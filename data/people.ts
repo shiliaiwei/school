@@ -1,0 +1,43 @@
+import { peopleImages1 } from "./peopleImages1";
+import { peopleImages2 } from "./peopleImages2";
+const img = { ...peopleImages1, ...peopleImages2 } as Record<string, string>;
+export const teacherList = [
+  { role: "English Teacher · Children Program", image: img["teacher-01"] },
+  { role: "English Teacher · Children Program", image: img["teacher-02"] },
+  { role: "Khmer Teacher · Primary", image: img["teacher-03"] },
+  { role: "Mathematics Teacher · Primary", image: img["teacher-04"] },
+  { role: "Science Teacher · Primary", image: img["teacher-05"] },
+  { role: "Computer Teacher · Digital Skills", image: img["teacher-06"] },
+  { role: "English Teacher · General English", image: img["teacher-07"] },
+  { role: "English Teacher · General English", image: img["teacher-08"] },
+  { role: "Khmer Teacher · Secondary", image: img["teacher-09"] },
+  { role: "Mathematics Teacher · Secondary", image: img["teacher-10"] },
+  { role: "Science Teacher · Secondary", image: img["teacher-11"] },
+  { role: "Art Teacher · Creative Learning", image: img["teacher-12"] },
+  { role: "Music Teacher · Creative Learning", image: img["teacher-13"] },
+  { role: "Sport Teacher · Physical Education", image: img["teacher-14"] },
+  { role: "Early Years Teacher · Kindergarten", image: img["teacher-15"] },
+  { role: "Early Years Teacher · Kindergarten", image: img["teacher-16"] },
+  { role: "Primary Teacher · Grade 1 to 3", image: img["teacher-17"] },
+  { role: "Primary Teacher · Grade 4 to 6", image: img["teacher-18"] },
+  { role: "Secondary Teacher · Grade 7 to 9", image: img["teacher-19"] },
+  { role: "English Teacher · Speaking and Listening", image: img["teacher-20"] },
+  { role: "English Teacher · Reading and Writing", image: img["teacher-21"] },
+  { role: "Computer Teacher · Coding Basics", image: img["teacher-22"] },
+  { role: "Library Teacher · Reading Program", image: img["teacher-23"] },
+  { role: "Student Support Teacher · Guidance", image: img["teacher-24"] },
+];
+export const staffList = [
+  { role: "Office Administrator · School Office", image: img["staff-01"] },
+  { role: "Finance Officer · Fees and Accounts", image: img["staff-02"] },
+  { role: "Admin Officer · Records and Support", image: img["staff-03"] },
+  { role: "Security Guard · Campus Safety", image: img["staff-04"] },
+  { role: "Cleaner · Clean Campus", image: img["staff-05"] },
+  { role: "School Driver · Student Transport", image: img["staff-06"] },
+  { role: "School Nurse · Health Care", image: img["staff-07"] },
+  { role: "Librarian · Library and Reading", image: img["staff-08"] },
+  { role: "IT Support · Computers and Network", image: img["staff-09"] },
+  { role: "Cook · School Kitchen", image: img["staff-10"] },
+  { role: "Gardener · Garden and Grounds", image: img["staff-11"] },
+  { role: "Receptionist · Parents and Visitors", image: img["staff-12"] },
+];

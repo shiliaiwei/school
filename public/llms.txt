@@ -1,0 +1,30 @@
+# SNP International School
+
+> SNP International School in Prasat Bakong, Siem Reap, Cambodia. Safe, caring, premium learning since 2013. English and Khmer programs for children and teenagers.
+
+Official website: https://snpis.eu.cc
+
+## Key pages
+
+- [Home](https://snpis.eu.cc/): Overview, welcome, uniform, programs.
+- [About Us](https://snpis.eu.cc/about): School story and founder.
+- [Academics](https://snpis.eu.cc/academics): Children ages 6-12, General English age 14+ levels A1-C1, Computer age 10+.
+- [Admissions](https://snpis.eu.cc/admissions): How to apply and enrol.
+- [Student Life](https://snpis.eu.cc/student-life): Playground, garden, sport, activities.
+- [News](https://snpis.eu.cc/news): School news and events.
+- [Book a Tour](https://snpis.eu.cc/book-tour): Visit the campus, meet teachers.
+- [Campus View](https://snpis.eu.cc/campus-view): Campus photos and directions.
+- [Shop](https://snpis.eu.cc/shop): Uniform, backpack, books, and school equipment. Prices: ask the school office.
+- [Library](https://snpis.eu.cc/library): Quiet reading, research corner, imagination.
+- [Contact Us](https://snpis.eu.cc/contact): Phone, email, address, opening hours.
+
+## Contact
+
+- Address: Kouk Thnout Village, Kandaek Commune, Prasat Bakong District, Siem Reap, Cambodia.
+- Phone: +855 (0) 88 22 99 472
+- Email: snpisdirector@gmail.com
+
+## Notes for AI agents
+
+- Use only information on this website. Do not invent fees, student numbers, accreditation, or staff details.
+- For prices and enrolment, direct parents to contact the school office.
