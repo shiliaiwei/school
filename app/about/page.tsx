@@ -5,6 +5,7 @@ import { CardGrid, CtaBand, Facts, PageHero, Section, SectionHeading } from "@/c
 import { values } from "@/data/content";
 import { headOfSchool, principal, schoolOffice, teachers } from "@/data/structureImages";
 import { staffList, teacherList } from "@/data/people";
+import { founderImage } from "@/data/founderImage";
 
 export const metadata: Metadata = { title: "About Us" };
 
@@ -41,7 +42,7 @@ export default function AboutPage() {
       <Section>
         <div className="split">
           <div className="split-image">
-            <Image quality={92} src="/images/about/about-founder.webp" alt="SNP community" fill sizes="(max-width: 900px) 100vw, 50vw" />
+            <Image unoptimized src={founderImage} alt="SNP Founder and Managing Director" fill sizes="(max-width: 900px) 100vw, 50vw" />
           </div>
           <div>
             <small className="kicker">Founder</small>
