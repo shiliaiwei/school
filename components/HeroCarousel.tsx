@@ -7,7 +7,7 @@ import { heroImage1 } from "@/data/heroImage1";
 import { heroImage2 } from "@/data/heroImage2";
 import { heroImage3 } from "@/data/heroImage3";
 const slides = [
-  { src: heroImage1, alt: "SNP group students activities on campus lawn football reading and music" },
+  { src: heroImage1, alt: "SNP uniform kids walk to school group activity" },
   { src: heroImage2, alt: "SNP group students garden science and art activities" },
   { src: heroImage3, alt: "SNP group students classroom learning activity" },
 ];

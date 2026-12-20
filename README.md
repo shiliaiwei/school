@@ -19,5 +19,3 @@ npm run build
 
 Forms open the visitor email app addressed to the school office. No database.
 Replace an image by keeping the same file name in `public/images/`.
-
-Live: https://snpis.eu.cc
