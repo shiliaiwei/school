@@ -2,6 +2,8 @@
 
 Next.js App Router website. No static HTML pages.
 
+**Design rules:** read [DESIGN-SKILL.md](DESIGN-SKILL.md) before changing design. Never add a ring element around the logo. Only `SINCE 2013` is blue sky.
+
 ## Structure
 
 - `app/` routes, layout, metadata, sitemap, robots, manifest
