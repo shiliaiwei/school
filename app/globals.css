@@ -943,3 +943,48 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .section { padding: 42px 16px; }
   .mail-form { padding: 22px 16px; }
 }
+
+/* Solid colours only. No mixed colours, no gradients, no coloured shadows,
+   no left highlight blocks, no bright shadow blocks. */
+.intake-band { background: var(--sky); color: #fff; }
+.intake-inner small, .intake-inner p { color: #fff; }
+.intake-chips span { background: #fff; border: 1px solid #fff; color: var(--sky); }
+.intake-action { background: #fff; color: var(--sky); box-shadow: none; }
+.intake-action:hover { transform: none; }
+.tour-cta { background: #147a08; box-shadow: none; }
+.tour-cta small, .tour-cta-text small, .tour-cta-text span { color: #fff; }
+.stats { background: #147a08; color: #fff; }
+.mission-flow::before { background: #e5e7eb; opacity: 1; }
+.mission-step { box-shadow: none; }
+.board-line { background: var(--sky); }
+.page-hero::after { background: rgba(10, 25, 52, 0.55); }
+.application-checklist {
+  border: 1px solid #e5e7eb; border-left: 1px solid #e5e7eb; background: #fff;
+}
+.board-card, .board-head, .board-principal, .teacher-grid article, .tree-node, .tree-root {
+  border-top: 1px solid #e5e7eb;
+}
+.site-header, .uniform figure img, .welcome-photo > img, .trust-badge,
+.explore-card, .card, .split-image, .gallery figure, .shop-hero-image,
+.product-main, .product-main:hover, .tree-node, .board-card,
+.nav-dropdown, .select-panel, .calendar-panel {
+  box-shadow: none;
+}
+.card, .explore-card, .product-main, .tree-node, .board-card { border: 1px solid #e5e7eb; }
+.nav-dropdown, .select-panel, .calendar-panel { border: 1px solid #e5e7eb; }
+
+/* Sticky: scroll down, main navigation only at top.
+   Scroll up, all header shows again. */
+.site-header { position: sticky; top: 0; z-index: 60; box-shadow: none; border-bottom: 1px solid #e5e7eb; }
+.header-top {
+  max-height: 84px; overflow: hidden; opacity: 1;
+  transition: max-height 0.25s ease, opacity 0.2s ease, padding 0.25s ease;
+}
+.site-header.header-hidden .header-top {
+  max-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0; pointer-events: none;
+}
+.main-nav { position: sticky; top: 0; z-index: 61; background: #fff; }
+@media (max-width: 900px) {
+  .header-top { max-height: 64px; }
+  .site-header.header-hidden .header-top { max-height: 0; }
+}
