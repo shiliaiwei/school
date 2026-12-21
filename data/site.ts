@@ -58,7 +58,7 @@ export const navLinks: readonly NavLink[] = [
   {
     label: "Admissions", href: "/admissions",
     children: [
-      { label: "How to Enroll", href: "/admissions#enroll", text: "Three simple steps" },
+      { label: "How to Enroll", href: "/admissions#enroll", text: "Six simple steps" },
       { label: "Placement and Scholarships", href: "/admissions#facts", text: "Free level check, honest guidance" },
       { label: "Inquire Now", href: "/admissions#inquire", text: "Ask our school office" },
       { label: "Book a Tour", href: "/book-tour", text: "See campus, meet teachers" },

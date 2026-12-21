@@ -8,6 +8,7 @@ import { navLinks, site, type NavLink } from "@/data/site";
  *   GET /site/content     -> page content records
  *   GET /news             -> news and events
  *   GET /admissions       -> admissions facts
+ *   POST /forms/{type}    -> encrypted form envelope (lib/form-security.ts)
  * Until then, local collected content is the safe fallback.
  */
 export const schoolApiBase = process.env.NEXT_PUBLIC_SNP_API_URL?.replace(/\/$/, "");

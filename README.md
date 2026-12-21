@@ -17,7 +17,12 @@ npm run dev
 npm run build
 ```
 
-Forms open the visitor email app addressed to the school office. No database.
+Forms are encrypted-API ready. Set `NEXT_PUBLIC_SNP_API_URL` and
+`NEXT_PUBLIC_SNP_FORM_PUBLIC_KEY_JWK` and every form sends an
+AES-256-GCM payload with its key wrapped by RSA-OAEP SHA-256 to
+`POST /forms/{admissions|book-tour|contact}`. Plaintext is never POSTed.
+Until the backend is configured, forms open the visitor email app
+addressed to the school office. No database.
 Replace an image by keeping the same file name in `public/images/`.
 
 ## Navigation and future realtime API

@@ -25,7 +25,7 @@ export default function BookTourPage() {
             <Facts items={["Trapeang Tim Campus", "Prasat Bakong, Siem Reap", "Free level check"]} />
             <p className="lead">Prefer to call? <a href={site.phoneHref}><strong>{site.phone}</strong></a></p>
           </div>
-          <MailForm title="Book your tour" text="Tell us your preferred day. Our office confirms with you." subject="Book a Tour" submitLabel="Book a Tour" note="This opens your email app. Our office confirms the time with you.">
+          <MailForm formType="book-tour" title="Book your tour" text="Tell us your preferred day. Our office confirms with you." subject="Book a Tour" submitLabel="Book a Tour" note="This opens your email app. Our office confirms the time with you.">
             <TextField label="Parent Name" name="Parent Name" required />
             <TextField label="Phone" name="Phone" type="tel" required />
             <TextField label="Child Age" name="Child Age" type="number" />
