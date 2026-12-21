@@ -44,15 +44,14 @@ export function MailForm({
           <small>SNP International School · Cambodia</small>
           <h3>{title}</h3>
           {text ? <p>{text}</p> : null}
-          <span className="form-secure">Protected form · Encrypted API ready</span>
         </div>
       ) : null}
       {children}
       <button type="submit" className="button button-green" disabled={status === "sending"}>
-        {status === "sending" ? "Sending securely..." : submitLabel}
+        {status === "sending" ? "Sending..." : submitLabel}
       </button>
-      {status === "sent" ? <p className="form-status" role="status">Sent securely. Our office will contact you.</p> : null}
-      {status === "error" ? <p className="form-status" role="status">Secure API unavailable. Your email app will open instead.</p> : null}
+      {status === "sent" ? <p className="form-status" role="status">Sent. Our office will contact you.</p> : null}
+      {status === "error" ? <p className="form-status" role="status">Your email app will open instead.</p> : null}
       <p className="form-note">{note}</p>
     </form>
   );
@@ -139,6 +138,98 @@ export function SelectField({ label, name, options }: { label: string; name: str
 
 export function ProgramField({ options }: { options: ProgramOption[] }) {
   return <SelectField label="Program" name="Program" options={options} />;
+}
+
+
+export function DateField({ label, name }: { label: string; name: string }) {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const [open, setOpen] = useState(false);
+  const [selected, setSelected] = useState<Date | null>(null);
+  const [view, setView] = useState(new Date(today.getFullYear(), today.getMonth(), 1));
+  const rootRef = useRef<HTMLDivElement>(null);
+  const listId = useId();
+
+  useEffect(() => {
+    function close(event: MouseEvent) {
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    document.addEventListener("mousedown", close);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("mousedown", close);
+      document.removeEventListener("keydown", escape);
+    };
+  }, []);
+
+  const year = view.getFullYear();
+  const month = view.getMonth();
+  const firstDay = new Date(year, month, 1).getDay();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const cells: (Date | null)[] = [
+    ...Array.from({ length: firstDay }, () => null),
+    ...Array.from({ length: daysInMonth }, (_, i) => new Date(year, month, i + 1)),
+  ];
+  const monthName = view.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  const value = selected
+    ? `${selected.getFullYear()}-${String(selected.getMonth() + 1).padStart(2, "0")}-${String(selected.getDate()).padStart(2, "0")}`
+    : "";
+  const shown = selected
+    ? selected.toLocaleDateString("en-US", { weekday: "short", day: "numeric", month: "long", year: "numeric" })
+    : "Select date";
+  const canPrev = view > new Date(today.getFullYear(), today.getMonth(), 1);
+
+  return (
+    <div className="select-field date-field" ref={rootRef}>
+      <span className="select-label" id={`${listId}-label`}>{label}</span>
+      <input type="hidden" name={name} value={value} />
+      <button
+        type="button"
+        className={`select-button date-button${open ? " open" : ""}`}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        aria-controls={listId}
+        aria-labelledby={`${listId}-label`}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span><strong>{shown}</strong></span>
+        <i aria-hidden="true">⌄</i>
+      </button>
+      {open ? (
+        <div className="calendar-panel" id={listId} role="dialog" aria-label={label}>
+          <div className="calendar-head">
+            <button type="button" aria-label="Previous month" disabled={!canPrev}
+              onClick={() => setView(new Date(year, month - 1, 1))}>‹</button>
+            <strong>{monthName}</strong>
+            <button type="button" aria-label="Next month"
+              onClick={() => setView(new Date(year, month + 1, 1))}>›</button>
+          </div>
+          <div className="calendar-week" aria-hidden="true">
+            {["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"].map((d) => <span key={d}>{d}</span>)}
+          </div>
+          <div className="calendar-days">
+            {cells.map((day, i) => day === null ? <span key={`empty-${i}`} /> : (
+              <button
+                key={day.toISOString()}
+                type="button"
+                disabled={day < today}
+                aria-pressed={selected?.getTime() === day.getTime()}
+                className={[
+                  day.getTime() === today.getTime() ? "today" : "",
+                  selected?.getTime() === day.getTime() ? "on" : "",
+                ].join(" ").trim()}
+                onClick={() => { setSelected(day); setOpen(false); }}
+              >
+                {day.getDate()}
+              </button>
+            ))}
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
 }
 
 export function MessageField() {

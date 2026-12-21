@@ -802,3 +802,76 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .nav-item.open .nav-dropdown a { animation: none; }
   .nav-dropdown a::before, .select-panel button::before { transition: none; }
 }
+
+/* Forms clean: no tech badge, no shadow, no top shadow/accent. One accent colour only. */
+.mail-form { box-shadow: none; border: 1px solid #e5e7eb; border-top: 1px solid #e5e7eb; }
+.mail-form input:focus, .mail-form select:focus, .mail-form textarea:focus {
+  border-color: #147a08; background: #fff; box-shadow: none;
+}
+.form-secure { display: none; }
+.select-button {
+  border: 1px solid #d7dee9; background: #fff; box-shadow: none;
+  transition: border-color 0.16s ease;
+}
+.select-button:hover, .select-button.open { border-color: #147a08; background: #fff; box-shadow: none; }
+.select-button i { background: #147a08; }
+.select-panel {
+  border: 1px solid #e5e7eb; border-top: 1px solid #e5e7eb;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+  animation: none;
+}
+.select-group { color: #147a08; }
+.select-panel button { transform: none; transition: none; }
+.select-panel button::before { background: #eef7ea; transition: transform 0.16s ease; }
+.select-panel button:hover, .select-panel button:focus { background: transparent; transform: none; }
+.select-panel button.on { background: #eef7ea; box-shadow: none; }
+
+/* Dropdown glitch fix: text never moves. Background highlight only. */
+@keyframes dropdownFadeIn { from { opacity: 0; } to { opacity: 1; } }
+.nav-dropdown {
+  border-top: 1px solid #e5e7eb;
+  transition: opacity 0.16s ease, visibility 0.16s;
+  transform: translate(-50%, 0);
+}
+.nav-item.open .nav-dropdown { animation: dropdownFadeIn 0.18s ease both; transform: translate(-50%, 0); }
+.nav-dropdown a { transform: none; transition: none; }
+.nav-item.open .nav-dropdown a { animation: dropdownFadeIn 0.2s ease both; }
+.nav-dropdown a::before { background: #eef7ea; transition: transform 0.16s ease; }
+.nav-dropdown a:hover, .nav-dropdown a:focus { background: transparent; transform: none; }
+.nav-dropdown a strong, .nav-dropdown a small { transform: none; }
+@media (max-width: 900px) {
+  .nav-dropdown { transform: none; }
+  .nav-item.open .nav-dropdown { animation: dropdownFadeIn 0.18s ease both; transform: none; }
+}
+
+/* Standard calendar popup. White, black, grey, one green accent. No mixed colours. */
+.calendar-panel {
+  position: absolute; top: calc(100% + 8px); left: 0; z-index: 50;
+  width: min(340px, 100%); min-width: min(300px, 100%);
+  border: 1px solid #e5e7eb; border-radius: 16px; background: #fff;
+  padding: 16px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+  animation: dropdownFadeIn 0.16s ease both;
+}
+.calendar-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.calendar-head strong { color: #000; font-size: 16px; font-weight: 800; }
+.calendar-head button {
+  width: 36px; height: 36px; border: 1px solid #e5e7eb; border-radius: 10px;
+  background: #fff; color: #000; cursor: pointer; font-size: 22px; line-height: 1;
+}
+.calendar-head button:hover:not(:disabled) { background: #eef7ea; border-color: #147a08; }
+.calendar-head button:disabled { color: #cbd5e1; cursor: default; }
+.calendar-week, .calendar-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.calendar-week span {
+  padding: 6px 0; color: #64748b; font-size: 12px; font-weight: 800; text-align: center;
+}
+.calendar-days button {
+  aspect-ratio: 1; border: 1px solid transparent; border-radius: 10px;
+  background: #fff; color: #000; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600;
+}
+.calendar-days button:hover:not(:disabled) { background: #eef7ea; }
+.calendar-days button.today { border-color: #147a08; color: #147a08; font-weight: 800; }
+.calendar-days button.on { background: #147a08; border-color: #147a08; color: #fff; font-weight: 800; }
+.calendar-days button:disabled { color: #cbd5e1; cursor: default; }
+@media (prefers-reduced-motion: reduce) {
+  .calendar-panel, .nav-item.open .nav-dropdown, .nav-item.open .nav-dropdown a { animation: none; }
+}

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MailForm, ProgramField, TextField } from "@/components/MailForm";
+import { DateField, MailForm, ProgramField, TextField } from "@/components/MailForm";
 import { CtaBand, Facts, PageHero, Section, SectionHeading, Steps } from "@/components/Sections";
 import { programOptions, tourSteps } from "@/data/content";
 import { site } from "@/data/site";
@@ -30,7 +30,7 @@ export default function BookTourPage() {
             <TextField label="Phone" name="Phone" type="tel" required />
             <TextField label="Child Age" name="Child Age" type="number" />
             <ProgramField options={programOptions} />
-            <TextField label="Preferred Date" name="Preferred Date" type="date" />
+            <DateField label="Preferred Date" name="Preferred Date" />
           </MailForm>
         </div>
       </Section>
