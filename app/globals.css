@@ -46,9 +46,11 @@ img { max-width: 100%; }
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 8px;
-  padding: 5px 20px;
+  /* Tight top/bottom padding: header height follows the unchanged brand only */
+  padding: 2px 20px;
 }
-.quick-links { display: flex; align-items: center; gap: 18px; }
+/* Quick links sit at the top edge, not centered inline with the logo */
+.quick-links { display: flex; align-items: center; align-self: start; padding-top: 6px; gap: 18px; }
 .quick-links-right { justify-content: flex-end; }
 .quick-links a {
   display: flex;
@@ -111,11 +113,11 @@ img { max-width: 100%; }
 .button-royal { background: var(--royal); color: #fff; }
 .button-outline { border: 2px solid var(--royal); color: var(--royal); background: #fff; }
 
-/* Home hero */
-.hero { position: relative; height: min(72vh, 640px); min-height: 420px; overflow: hidden; background: var(--royal); }
+/* Home hero: full 16/9 slide image, bottom never cropped or hidden */
+.hero { position: relative; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 92vh; min-height: 0; overflow: hidden; background: #fff; }
 .hero-slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: none; filter: none; backdrop-filter: none; }
 .hero-slide.on { opacity: 1; visibility: visible; }
-.hero-slide img { object-fit: cover; object-position: center 45%; filter: none; }
+.hero-slide img { object-fit: contain; object-position: center center; filter: none; }
 .hero-arrow {
   position: absolute;
   top: 50%;
@@ -375,8 +377,8 @@ img { max-width: 100%; }
 .footer-copy { border-top: 1px solid rgba(255, 255, 255, 0.16); padding: 20px; text-align: center; font-size: 12px; letter-spacing: 0.12em; }
 
 @media (max-width: 900px) {
-  .header-top { grid-template-columns: auto 1fr auto; gap: 6px; padding: 4px 10px; }
-  .quick-links { gap: 7px; }
+  .header-top { grid-template-columns: auto 1fr auto; gap: 6px; padding: 2px 10px; }
+  .quick-links { gap: 7px; padding-top: 4px; }
   .quick-links a { font-size: 7px; letter-spacing: 0.05em; }
   .quick-links svg { width: 16px; height: 16px; }
   .quick-links .hide-phone { display: none; }
@@ -386,8 +388,8 @@ img { max-width: 100%; }
   .brand-text span, .brand-text small { display: none; }
   .main-nav-inner { justify-content: flex-start; gap: 18px; height: 30px; padding: 0 12px; }
   .site-header.header-hidden { transform: translateY(calc(-100% + 30px)); }
-  .hero { height: 34vh; min-height: 240px; }
-  .hero-slide img { object-position: center 45%; }
+  .hero { height: auto; aspect-ratio: 16 / 9; max-height: none; min-height: 0; }
+  .hero-slide img { object-fit: contain; object-position: center center; }
   .page-hero > img, .card-media img, .split-image img, .gallery-media img { object-position: center 40%; }
   .hero-arrow { font-size: 44px; padding: 6px; }
   .uniform-grid, .welcome-grid { grid-template-columns: 1fr; padding: 44px 20px; gap: 32px; }
