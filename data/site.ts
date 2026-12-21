@@ -40,7 +40,7 @@ export const navLinks: readonly NavLink[] = [
       { label: "Founder Message", href: "/about#founder", text: "Founder and Managing Director" },
       { label: "Mission and Values", href: "/about#mission", text: "Quality education, character first" },
       { label: "School Structure", href: "/about#structure", text: "Simple, official management" },
-      { label: "Our Teachers", href: "/about#teachers", text: "24 teachers, caring guidance" },
+      { label: "Our Teachers", href: "/about#teachers", text: "Strong learning, caring guidance" },
       { label: "Our Staff", href: "/about#staff", text: "Safe, clean, supported campus" },
     ],
   },

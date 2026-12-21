@@ -30,7 +30,7 @@ export default function AdmissionsPage() {
             <h2>Ask about admissions</h2>
             <p className="lead">Send this form and your email app opens to our school office. Or call <a href={site.phoneHref}>{site.phone}</a>.</p>
           </div>
-          <MailForm subject="Admissions inquiry" submitLabel="Send Inquiry" note="Online inquiry does not confirm enrollment. Our office confirms with you directly.">
+          <MailForm title="Admissions inquiry" text="Ask about programs, placement and enrollment." subject="Admissions inquiry" submitLabel="Send Inquiry" note="Online inquiry does not confirm enrollment. Our office confirms with you directly.">
             <TextField label="Parent Name" name="Parent Name" required />
             <TextField label="Phone" name="Phone" type="tel" required />
             <ProgramField options={programOptions} />

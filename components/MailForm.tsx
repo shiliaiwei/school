@@ -3,7 +3,7 @@
 import type { FormEvent, ReactNode } from "react";
 import { site } from "@/data/site";
 
-export function MailForm({ subject, submitLabel, note, children }: { subject: string; submitLabel: string; note: string; children: ReactNode }) {
+export function MailForm({ subject, submitLabel, note, title, text, children }: { subject: string; submitLabel: string; note: string; title?: string; text?: string; children: ReactNode }) {
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -14,6 +14,7 @@ export function MailForm({ subject, submitLabel, note, children }: { subject: st
 
   return (
     <form className="mail-form" onSubmit={onSubmit}>
+      {title ? <div className="form-head"><small>SNP International School</small><h3>{title}</h3>{text ? <p>{text}</p> : null}</div> : null}
       {children}
       <button type="submit" className="button button-green">{submitLabel}</button>
       <p className="form-note">{note}</p>
@@ -25,7 +26,7 @@ export function TextField({ label, name, type = "text", required = false }: { la
   return (
     <label>
       {label}
-      <input name={name} type={type} required={required} autoComplete={type === "tel" ? "tel" : undefined} />
+      <input name={name} type={type} required={required} placeholder={label} autoComplete={type === "tel" ? "tel" : "name"} />
     </label>
   );
 }
@@ -45,7 +46,7 @@ export function MessageField() {
   return (
     <label>
       Message
-      <textarea name="Message" rows={4} />
+      <textarea name="Message" rows={4} placeholder="How can we help?" />
     </label>
   );
 }

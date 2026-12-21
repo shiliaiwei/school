@@ -25,7 +25,7 @@ export default function ContactPage() {
               <span>Sat 8:00 AM - 12:00 PM</span>
             </div>
           </div>
-          <MailForm subject="Website message" submitLabel="Send Message" note="This opens your email app to our school office.">
+          <MailForm title="Send a message" text="Simple and clear. Our office replies within 24 hours." subject="Website message" submitLabel="Send Message" note="This opens your email app to our school office.">
             <TextField label="Your Name" name="Your Name" required />
             <TextField label="Phone" name="Phone" type="tel" required />
             <MessageField />

@@ -27,8 +27,8 @@ export const englishLevels: Card[] = [
 ];
 
 export const values: Card[] = [
-  { kicker: "Mission", title: "Quality Education", text: "Strong English and digital skills, discipline and confidence, for the genuine needs of our community." },
-  { kicker: "Vision", title: "Ready for the Future", text: "Knowledge, skills and opportunity for further study, professional careers and societal leadership." },
+  { kicker: "Mission", title: "Quality Education", text: "Provide quality education, develop strong English and digital skills, build discipline and confidence, support deserving students, and deliver learning programs that address the genuine needs of our community." },
+  { kicker: "Vision", title: "Ready for the Future", text: "To become a high-quality educational institution that provides knowledge, skills, and opportunities to students, preparing them with confidence for further academic studies, professional careers, and future societal leadership." },
   { kicker: "Values", title: "Character First", text: "", points: ["Discipline and accountability", "Integrity and kindness", "Curiosity and innovation"] },
 ];
 

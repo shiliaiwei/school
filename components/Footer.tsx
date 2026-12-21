@@ -3,30 +3,48 @@ import Link from "next/link";
 import { site } from "@/data/site";
 
 const columns = [
-  { title: "About Us", links: [["Welcome", "/about"], ["Our Learning", "/academics"], ["Campus", "/campus-view"]] },
-  { title: "Academics", links: [["Children Program", "/academics"], ["General English", "/academics"], ["Computer Skills", "/academics"]] },
-  { title: "Admissions", links: [["Inquire Now", "/admissions"], ["Application Form", "/admissions"], ["Book a Tour", "/book-tour"]] },
-  { title: "School Life", links: [["Student Life", "/student-life"], ["Shop", "/shop"], ["Library", "/library"]] },
+  { title: "About", links: [["Founder Message", "/about#founder"], ["Mission and Values", "/about#mission"], ["School Structure", "/about#structure"], ["Our Teachers", "/about#teachers"]] },
+  { title: "Academics", links: [["Kindergarten", "/academics#kindergarten"], ["Primary Grades 1-6", "/academics#primary"], ["Secondary Grades 7-12", "/academics#secondary"], ["English and Computer", "/academics#english"]] },
+  { title: "Admissions", links: [["How to Enroll", "/admissions#enroll"], ["Inquire Now", "/admissions#inquire"], ["Book a Tour", "/book-tour"], ["Campus View", "/campus-view"]] },
+  { title: "Student Life", links: [["Playground and Sport", "/student-life#outdoor"], ["Library", "/library"], ["School Shop", "/shop"], ["News and Events", "/news"]] },
 ] as const;
 
 export function Footer() {
   return (
     <footer className="site-footer">
-      <div className="footer-grid">
+      <div className="footer-top">
         <div className="footer-brand">
-          <Image quality={92} src={site.logo} alt="SNP logo" width={64} height={64} />
-          <p>SNP International School Cambodia.<br />Safe, caring, premium learning since 2013.</p>
+          <div className="footer-brand-row">
+            <Image quality={92} src={site.logo} alt="SNP logo" width={72} height={72} />
+            <div><strong>SNP</strong><span>International School</span><small>Cambodia · Since 2013</small></div>
+          </div>
+          <p>Build Yourselves Before Helping Others</p>
+          <p>Quality bilingual education, strong English and digital skills, discipline and confidence.</p>
+        </div>
+        <div className="footer-contact">
+          <h4>Contact</h4>
+          <a href={site.phoneHref}>{site.phone}</a>
+          <a href={site.phone2Href}>{site.phone2}</a>
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <span>{site.campus}</span>
+          <span>{site.address}</span>
+          <span>Mon - Fri 7:30 AM - 5:00 PM</span>
+          <span>Sat 8:00 AM - 12:00 PM</span>
+          <a className="footer-directions" href={site.directionsUrl} target="_blank" rel="noreferrer">Get Directions</a>
         </div>
         {columns.map((column) => (
-          <div key={column.title}>
+          <nav key={column.title} aria-label={column.title}>
             <h4>{column.title}</h4>
             {column.links.map(([label, href]) => (
-              <Link prefetch scroll key={label} href={href}>{label}</Link>
+              <Link prefetch scroll={href.includes("#") ? false : true} key={label} href={href}>{label}</Link>
             ))}
-          </div>
+          </nav>
         ))}
       </div>
-      <div className="footer-copy">© 2026 SNP INTERNATIONAL SCHOOL. ALL RIGHTS RESERVED.</div>
+      <div className="footer-copy">
+        <span>© 2026 SNP International School. All rights reserved.</span>
+        <span>Prasat Bakong · Siem Reap · Cambodia</span>
+      </div>
     </footer>
   );
 }
