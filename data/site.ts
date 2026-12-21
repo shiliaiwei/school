@@ -17,10 +17,10 @@ export const site = {
 } as const;
 
 export const quickLinks = [
-  { label: "Inquire", ariaLabel: "Inquire Now", href: "/contact", icon: "question", side: "left" },
   { label: "Application", ariaLabel: "Application Form", href: "/admissions", icon: "form", side: "left" },
   { label: "Reenrol", ariaLabel: "Reenrolment Form", href: "/admissions", icon: "check", side: "left", hideOnPhone: true },
-  { label: "Admissions", ariaLabel: "Admissions", href: "/admissions", icon: "school", side: "right" },
+  { label: "Admissions", ariaLabel: "Admissions", href: "/admissions", icon: "school", side: "left" },
+  { label: "Inquire", ariaLabel: "Inquire Now", href: "/contact", icon: "question", side: "right" },
   { label: "Tour", ariaLabel: "Book a Tour", href: "/book-tour", icon: "calendar", side: "right" },
   { label: "Campus", ariaLabel: "Campus View", href: "/campus-view", icon: "pin", side: "right", hideOnPhone: true },
 ] as const;
