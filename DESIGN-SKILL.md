@@ -33,6 +33,7 @@ Read this file before changing the SNP website. These are the owner rules.
 - Active menu: bold title text only, uniform/logo green. No pill, no underline, no chip.
 - Active text show animation stays smooth.
 - Program dropdown icon must be clear and recognizable: large bold chevron.
+- Main navigation dropdown icon: tiny green chevron, 9px, no circle (user pick, icon 4). Simple and subtle.
 - Category filter chips stay in one row and scroll sideways. Never wrap to many rows.
 
 ## Color and surface rules
