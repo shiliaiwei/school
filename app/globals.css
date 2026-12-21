@@ -1210,3 +1210,15 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .footer-brand, .footer-contact { grid-column: 1 / -1; }
 }
 .footer-contact a[href^="mailto:"] { font-size: 13.5px; overflow-wrap: anywhere; }
+
+/* Glitch fix all pages: hover never moves text or cards.
+   Highlight is background and border colour only. */
+.button:hover, .tour-cta:hover, .tour-cta.pressed, .explore-card:hover,
+.cta-band a:hover, .library-tabs button:hover, .card:hover,
+.timeline article:hover, .board-card:hover, .tree-node:hover {
+  transform: none;
+}
+.timeline article { min-width: 0; }
+.timeline h3, .timeline p, .timeline time { overflow-wrap: break-word; }
+img { max-width: 100%; }
+html, body { overflow-x: hidden; }
