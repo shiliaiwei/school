@@ -102,6 +102,24 @@ const graph = {
       publisher: { "@id": `${site.url}/#school` },
       about: { "@id": `${site.url}/#school` },
     },
+    {
+      "@type": "ItemList",
+      "@id": `${site.url}/#sitelinks`,
+      name: "SNP International School Siem Reap main pages",
+      itemListElement: [
+        ["Admissions and Enrollment", "/admissions"],
+        ["Kindergarten to Grade 12 Academics", "/academics"],
+        ["Book a School Tour", "/book-tour"],
+        ["About Our School", "/about"],
+        ["Campus View", "/campus-view"],
+        ["Contact", "/contact"],
+      ].map(([name, route], index) => ({
+        "@type": "SiteNavigationElement",
+        position: index + 1,
+        name,
+        url: `${site.url}${route}`,
+      })),
+    },
     ...routes.map((route) => ({
       "@type": "WebPage",
       "@id": `${site.url}${route === "/" ? "" : route}#webpage`,

@@ -1067,3 +1067,7 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
 .seo-internal-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 30px; }
 .seo-internal-links a { border: 1px solid #147a08; border-radius: 999px; color: #147a08; font-weight: 900; padding: 11px 18px; }
 .seo-internal-links a:hover, .seo-internal-links a:focus-visible { background: #147a08; color: #fff; outline: none; }
+
+/* Clear main-page links for search sitelinks structure */
+.footer-sitelinks { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center; max-width: 1280px; margin: 0 auto; padding: 20px 28px 4px; }
+.footer-sitelinks a { color: #fff; font-weight: 900; text-decoration: underline; text-underline-offset: 4px; }
