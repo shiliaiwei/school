@@ -14,6 +14,7 @@ export function Header() {
   const [hidden, setHidden] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const lastY = useRef(0);
+  const lastToggle = useRef(0);
 
   useEffect(() => {
     let ticking = false;
@@ -23,9 +24,14 @@ export function Header() {
       requestAnimationFrame(() => {
         const y = window.scrollY;
         const delta = y - lastY.current;
-        if (y < 140) setHidden(false);
-        else if (delta > 6) setHidden(true);
-        else if (delta < -6) setHidden(false);
+        const now = performance.now();
+        // Hysteresis: never toggle back and forth during the header
+        // animation. That feedback loop was the scroll glitch.
+        if (now - lastToggle.current > 350) {
+          if (y < 140) { setHidden(false); lastToggle.current = now; }
+          else if (delta > 12) { setHidden(true); lastToggle.current = now; }
+          else if (delta < -12) { setHidden(false); lastToggle.current = now; }
+        }
         lastY.current = y;
         ticking = false;
       });
