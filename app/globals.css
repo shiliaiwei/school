@@ -875,3 +875,71 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
 @media (prefers-reduced-motion: reduce) {
   .calendar-panel, .nav-item.open .nav-dropdown, .nav-item.open .nav-dropdown a { animation: none; }
 }
+
+/* Blue sky brand accent: Since 2013 + top header logo ring */
+:root { --sky: #0284c7; --sky-light: #38bdf8; }
+.brand img {
+  border: 2px solid var(--sky); border-radius: 50%;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--sky);
+}
+.brand-text small { color: var(--sky); font-weight: 800; }
+.footer-brand-row img {
+  border: 2px solid var(--sky-light); border-radius: 50%;
+  box-shadow: 0 0 0 3px #07152e, 0 0 0 5px var(--sky-light);
+}
+.footer-brand-row small { color: var(--sky-light); font-weight: 800; }
+
+/* Mobile first responsive priority. PC layout kept above 900px. */
+@media (min-width: 901px) {
+  .header-top { padding: 4px 24px; }
+  .brand img { width: 56px; height: 56px; }
+  .brand-text small { font-size: 9px; }
+  .main-nav-inner { height: 40px; }
+  .nav-item { height: 40px; }
+}
+@media (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 6px; padding: 5px 10px;
+  }
+  .brand { gap: 8px; min-width: 0; }
+  .brand img { width: 42px; height: 42px; flex: none; }
+  .brand-text strong { font-size: 17px; }
+  .brand-text span { display: none; }
+  .brand-text small {
+    display: block; margin-top: 2px; color: var(--sky);
+    font-size: 7px; font-weight: 800; letter-spacing: 0.12em; white-space: nowrap;
+  }
+  .quick-links { gap: 8px; padding-top: 2px; min-width: 0; }
+  .quick-links a { min-width: 40px; min-height: 44px; justify-content: center; font-size: 7px; }
+  .quick-links svg { width: 18px; height: 18px; }
+  .main-nav-inner {
+    justify-content: flex-start; height: 42px; padding: 0 10px; gap: 6px;
+    overflow-x: auto; overflow-y: visible; -webkit-overflow-scrolling: touch;
+  }
+  .nav-item { height: 42px; }
+  .main-nav a { padding: 12px 6px; font-size: 10px; }
+  .nav-caret { padding: 12px 4px 12px 1px; }
+  .section { padding: 46px 18px; }
+  .quality-inner, .why-inner { padding-left: 18px; padding-right: 18px; }
+  h1 { font-size: clamp(34px, 10vw, 46px); }
+  h2 { font-size: clamp(28px, 8vw, 38px); }
+  .button { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; }
+  .mail-form { padding: 24px 18px; }
+  .mail-form input, .mail-form select, .mail-form textarea, .select-button { min-height: 52px; font-size: 16px; }
+  .select-panel { max-height: 58vh; }
+  .calendar-panel { left: 0; right: 0; width: auto; min-width: 0; }
+  .calendar-days button { min-height: 42px; }
+  .footer-top { padding: 44px 18px 30px; }
+}
+@media (max-width: 420px) {
+  .header-top { gap: 4px; padding: 5px 8px; }
+  .brand { gap: 6px; }
+  .brand img { width: 38px; height: 38px; }
+  .brand-text strong { font-size: 15px; }
+  .brand-text small { font-size: 6.5px; letter-spacing: 0.08em; }
+  .quick-links { gap: 5px; }
+  .quick-links a { min-width: 36px; }
+  .section { padding: 42px 16px; }
+  .mail-form { padding: 22px 16px; }
+}
