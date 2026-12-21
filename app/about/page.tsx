@@ -6,6 +6,7 @@ import { values } from "@/data/content";
 import { headOfSchool, principal, schoolOffice, teachers } from "@/data/structureImages";
 import { staffList, teacherList } from "@/data/people";
 import { founderImage } from "@/data/founderImage";
+import { academicLead, studentSupport } from "@/data/boardImages";
 
 export const metadata: Metadata = {
   title: "About Us | Founder, Teachers and School Structure",
@@ -16,7 +17,9 @@ export const metadata: Metadata = {
 const structure = [
   ["Head of School", "School direction, quality and safety.", headOfSchool],
   ["Principal", "Daily learning, teachers and students.", principal],
+  ["Academic Lead", "Curriculum, English and learning quality.", academicLead],
   ["Teachers", "Strong lessons, care and guidance.", teachers],
+  ["Student Support", "Guidance, wellbeing and family support.", studentSupport],
   ["School Office", "Admissions, parents and support.", schoolOffice],
 ] as const;
 
@@ -32,7 +35,7 @@ export default function AboutPage() {
       />
       <Section>
         <SectionHeading kicker="Our Story" title="Build Yourselves Before Helping Others" />
-        <p className="lead" style={{ maxWidth: 860, margin: "0 auto", textAlign: "center" }}>
+        <p className="lead" style={{ maxWidth: 860, margin: "0 auto", textAlign: "left" }}>
           SNP began with first classrooms for English and computer literacy for local children. Today, graduates and active learners grow with bilingual fluency, computing skill and moral values.
         </p>
         <div style={{ display: "flex", justifyContent: "center" }}>
@@ -69,21 +72,21 @@ export default function AboutPage() {
       </Section>
       <Section id="structure">
         <SectionHeading kicker="School Structure" title="Simple, official management." />
-        <div className="structure-tree" aria-label="School structure tree map">
-          <article className="tree-node tree-root">
-            <Image quality={92} src={structure[0][2]} alt={structure[0][0]} width={1000} height={1250} sizes="180px" />
-            <div><h3>{structure[0][0]}</h3><p>{structure[0][1]}</p></div>
+        <div className="official-board" aria-label="Official school structure board">
+          <article className="board-card board-head">
+            <Image unoptimized quality={92} src={structure[0][2]} alt={structure[0][0]} width={640} height={800} sizes="(max-width: 900px) 70vw, 320px" />
+            <div><small>Official Board</small><h3>{structure[0][0]}</h3><p>{structure[0][1]}</p></div>
           </article>
-          <div className="tree-line" aria-hidden="true" />
-          <article className="tree-node">
-            <Image quality={92} src={structure[1][2]} alt={structure[1][0]} width={1000} height={1250} sizes="180px" />
-            <div><h3>{structure[1][0]}</h3><p>{structure[1][1]}</p></div>
+          <div className="board-line" aria-hidden="true" />
+          <article className="board-card board-principal">
+            <Image unoptimized quality={92} src={structure[1][2]} alt={structure[1][0]} width={640} height={800} sizes="(max-width: 900px) 70vw, 320px" />
+            <div><small>School Leadership</small><h3>{structure[1][0]}</h3><p>{structure[1][1]}</p></div>
           </article>
-          <div className="tree-branch" aria-hidden="true"><span /><span /></div>
-          <div className="tree-children">
+          <div className="board-branch" aria-hidden="true"><span /><span /><span /><span /></div>
+          <div className="board-grid">
             {structure.slice(2).map(([role, text, image]) => (
-              <article className="tree-node" key={role}>
-                <Image quality={92} src={image} alt={role} width={1000} height={1250} sizes="180px" />
+              <article className="board-card" key={role}>
+                <Image unoptimized quality={92} src={image} alt={role} width={640} height={800} sizes="(max-width: 900px) 45vw, 260px" />
                 <div><h3>{role}</h3><p>{text}</p></div>
               </article>
             ))}
@@ -92,7 +95,7 @@ export default function AboutPage() {
       </Section>
       <Section tone="ice" id="teachers">
         <SectionHeading kicker="Our Teachers" title="Strong learning, caring guidance." />
-        <div className="people-grid">
+        <div className="people-grid teacher-grid">
           {teacherList.map((person) => (
             <article key={person.role + person.image.slice(-24)}>
               <Image unoptimized src={person.image} alt={person.role} width={560} height={700} sizes="(max-width: 900px) 33vw, 16vw" />
