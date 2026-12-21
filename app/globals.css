@@ -587,3 +587,21 @@ section[id], div[id] { scroll-margin-top: 118px; }
 .tree-children { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; width: min(900px, 100%); }
 .tree-children .tree-node { width: 100%; }
 @media (max-width: 700px) { .tree-children { grid-template-columns: 1fr; } .tree-branch { display: none; } .tree-node { padding: 16px; } }
+
+/* Dropdown amazing slide: top to bottom, smooth and fast, one open at a time */
+@keyframes dropdownSlideDown {
+  from { opacity: 0; transform: translate(-50%, -14px); clip-path: inset(0 0 100% 0 round 0 0 16px 16px); }
+  to { opacity: 1; transform: translate(-50%, 0); clip-path: inset(0 0 0 0 round 0 0 16px 16px); }
+}
+.nav-dropdown { transform-origin: top center; transition: opacity 0.16s ease, transform 0.18s ease, visibility 0.16s; }
+.nav-item.open .nav-dropdown { animation: dropdownSlideDown 0.22s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.nav-dropdown a { transition: background 0.16s ease, transform 0.16s ease; }
+.nav-dropdown a:hover, .nav-dropdown a:focus { transform: translateX(3px); }
+@media (max-width: 900px) {
+  @keyframes dropdownSlideDownPhone {
+    from { opacity: 0; transform: translateY(-14px); clip-path: inset(0 0 100% 0 round 16px); }
+    to { opacity: 1; transform: translateY(0); clip-path: inset(0 0 0 0 round 16px); }
+  }
+  .nav-item.open .nav-dropdown { animation: dropdownSlideDownPhone 0.22s cubic-bezier(0.22, 1, 0.36, 1) both; }
+}
+@media (prefers-reduced-motion: reduce) { .nav-item.open .nav-dropdown { animation: none; } }

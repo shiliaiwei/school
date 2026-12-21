@@ -33,7 +33,7 @@ export default function AboutPage() {
       <Section>
         <SectionHeading kicker="Our Story" title="Build Yourselves Before Helping Others" />
         <p className="lead" style={{ maxWidth: 860, margin: "0 auto", textAlign: "center" }}>
-          SNP began with first classrooms for English and computer literacy for local children. Today, over 500 graduates and active learners grow with bilingual fluency, computing skill and moral values.
+          SNP began with first classrooms for English and computer literacy for local children. Today, graduates and active learners grow with bilingual fluency, computing skill and moral values.
         </p>
         <div style={{ display: "flex", justifyContent: "center" }}>
           <Facts items={["Established March 2013", "Prasat Bakong, Siem Reap", "English + Khmer"]} />
