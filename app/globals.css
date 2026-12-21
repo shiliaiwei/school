@@ -1127,3 +1127,35 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .brand-text strong span { font-size: 6.5px; }
   .brand-text small { font-size: 6.5px; }
 }
+
+/* Top header brand: logo left, school name right of logo, quick links right.
+   No ring or any added element on the logo. Only SINCE 2013 blue sky. */
+.header-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-height: 88px; overflow: visible; padding: 6px 24px; }
+.site-header.header-hidden .header-top { max-height: 0; overflow: hidden; padding-top: 0; padding-bottom: 0; }
+.brand { justify-self: start; flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; text-align: left; overflow: visible; flex: none; }
+.brand img { width: 54px; height: 54px; flex: none; border: 0; outline: 0; box-shadow: none; background: transparent; padding: 0; border-radius: 0; }
+.brand-text { display: block; text-align: left; overflow: visible; }
+.brand-text strong { display: block; font-size: 22px; line-height: 1.15; letter-spacing: 0.06em; white-space: nowrap; color: #000; }
+.brand-text strong span { display: inline; margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #000; }
+.brand-text small { display: block; margin-top: 2px; font-size: 9px; line-height: 1.2; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap; color: #000; }
+.brand-text small span { display: inline; margin: 0; font-size: inherit; letter-spacing: inherit; color: #000; }
+.brand-text small .brand-since { color: var(--sky); font-weight: 900; }
+.quick-links { align-self: center; padding-top: 0; }
+@media (max-width: 900px) {
+  .header-top { max-height: 76px; gap: 8px; padding: 5px 10px; }
+  .site-header.header-hidden .header-top { max-height: 0; }
+  .brand { gap: 8px; }
+  .brand img { width: 42px; height: 42px; }
+  .brand-text strong { font-size: 16px; }
+  .brand-text strong span { display: inline; font-size: 8px; letter-spacing: 0.1em; }
+  .brand-text small { font-size: 7.5px; letter-spacing: 0.1em; }
+}
+@media (max-width: 560px) {
+  .brand-text strong span { display: none; }
+  .quick-links { gap: 4px; }
+}
+@media (max-width: 420px) {
+  .brand img { width: 38px; height: 38px; }
+  .brand-text strong { font-size: 15px; }
+  .brand-text small { font-size: 6.5px; letter-spacing: 0.06em; }
+}

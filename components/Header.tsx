@@ -61,21 +61,10 @@ export function Header() {
   }, [pathname]);
 
   const warm = (href: string) => () => router.prefetch(href);
-  const left = quickLinks.filter((link) => link.side === "left");
-  const right = quickLinks.filter((link) => link.side === "right");
 
   return (
     <header className={hidden ? "site-header header-hidden" : "site-header"}>
       <div className="header-top">
-        <div className="quick-links">
-          {left.map((link) => (
-            <Link key={link.label} href={link.href} prefetch scroll aria-label={link.ariaLabel} onPointerEnter={warm(link.href)} onTouchStart={warm(link.href)} onFocus={warm(link.href)} className={"hideOnPhone" in link && link.hideOnPhone ? "hide-phone" : undefined}>
-              <QuickIcon name={link.icon} />
-              <span>{link.label}</span>
-            </Link>
-          ))}
-        </div>
-
         <Link className="brand" href="/" prefetch scroll aria-label="SNP International School home" onPointerEnter={warm("/")} onTouchStart={warm("/")}>
           <Image quality={92} src={site.logo} alt="SNP International School logo" width={54} height={54} priority />
           <span className="brand-text">
@@ -85,7 +74,7 @@ export function Header() {
         </Link>
 
         <div className="quick-links quick-links-right">
-          {right.map((link) => (
+          {quickLinks.map((link) => (
             <Link key={link.label} href={link.href} prefetch scroll aria-label={link.ariaLabel} onPointerEnter={warm(link.href)} onTouchStart={warm(link.href)} onFocus={warm(link.href)} className={"hideOnPhone" in link && link.hideOnPhone ? "hide-phone" : undefined}>
               <QuickIcon name={link.icon} />
               <span>{link.label}</span>

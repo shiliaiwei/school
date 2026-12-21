@@ -4,7 +4,7 @@ Read this file before changing the SNP website. These are the owner rules.
 
 ## Brand and header
 
-- Keep the SNP logo at the top center brand.
+- Keep the SNP logo at the top left brand, school name right of the logo, quick links right.
 - **Never add any element to the logo anywhere: header, footer, homepage, or favicon.**
   No ring, border, outline, double ring, glow, circle frame, white circle background,
   shadow, padding frame, or decorative element around the logo.
