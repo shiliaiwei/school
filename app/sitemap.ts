@@ -16,10 +16,8 @@ const priorities: Record<string, number> = {
   "/key-stages": 0.85,
   "/school-calendar": 0.8,
   "/facilities-partnerships": 0.75,
-  "/school-policy": 0.6,
-  "/school-privacy": 0.6,
-  "/website-terms": 0.5,
-  "/website-privacy": 0.5,
+  "/policy": 0.6,
+  "/privacy": 0.6,
 };
 
 const images: Record<string, string> = {
@@ -34,10 +32,8 @@ const images: Record<string, string> = {
   "/campus-view": "/images/campus/campus-main.webp",
   "/shop": "/images/shop/shop-hero.webp",
   "/library": "/images/library/library-hero.webp",
-  "/school-policy": "/images/campus/campus-welcome.webp",
-  "/school-privacy": "/images/campus/campus-welcome.webp",
-  "/website-terms": "/images/campus/campus-welcome.webp",
-  "/website-privacy": "/images/campus/campus-welcome.webp",
+  "/policy": "/images/campus/campus-welcome.webp",
+  "/privacy": "/images/campus/campus-welcome.webp",
   "/school-calendar": "/images/news/news-academic-year.webp",
   "/key-stages": "/images/academics/academics-secondary.webp",
   "/facilities-partnerships": "/images/campus/campus-main.webp",

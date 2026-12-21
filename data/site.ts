@@ -93,10 +93,8 @@ export const navLinks: readonly NavLink[] = [
       { label: "Contact Us", href: "/contact", text: "Phone, email and address" },
       { label: "Book a Tour", href: "/book-tour", text: "Visit SNP campus" },
       { label: "Get Directions", href: "/campus-view", text: "Prasat Bakong, Siem Reap" },
-      { label: "School Policy", href: "/school-policy", text: "Enrollment, fees and safety" },
-      { label: "School Privacy", href: "/school-privacy", text: "Student and parent information" },
-      { label: "Website Terms", href: "/website-terms", text: "Using this website" },
-      { label: "Website Privacy", href: "/website-privacy", text: "Forms, cookies and website data" },
+      { label: "Policy", href: "/policy", text: "School policy and website terms" },
+      { label: "Privacy", href: "/privacy", text: "Student, parent and website privacy" },
     ],
   },
 ];
@@ -104,5 +102,5 @@ export const navLinks: readonly NavLink[] = [
 export const routes = [
   "/", "/about", "/academics", "/admissions", "/student-life", "/news",
   "/contact", "/book-tour", "/campus-view", "/shop", "/library",
-  "/school-policy", "/school-privacy", "/website-terms", "/website-privacy", "/school-calendar", "/key-stages", "/facilities-partnerships",
+  "/policy", "/privacy", "/school-calendar", "/key-stages", "/facilities-partnerships",
 ] as const;

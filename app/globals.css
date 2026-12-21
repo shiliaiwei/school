@@ -1732,3 +1732,28 @@ body { padding-top: var(--header-h); }
 @media (max-width: 900px) {
   .nav-caret { width: auto; height: auto; padding: 10px 3px; }
 }
+
+/* Footer blue sky (user order) + short demo disclaimer note.
+   Solid blue sky only, no gradient, no mixed color. Logo stays clean,
+   no ring or added element. SINCE 2013 white here for contrast on blue;
+   header SINCE 2013 stays blue sky. */
+.site-footer { background: #0284C7; color: #fff; }
+.site-footer h4 { color: #fff; }
+.footer-brand p, .footer-brand p:first-of-type { color: #fff; }
+.footer-brand-row small { color: #fff; }
+.footer-brand-row small .brand-since { color: #fff; }
+.footer-top nav a, .footer-contact a, .footer-contact span { color: #fff; }
+.footer-top nav a:hover, .footer-contact a:hover { color: #fff; text-decoration: underline; }
+.footer-directions { color: #fff !important; text-decoration: underline; }
+.footer-note {
+  max-width: 1280px; margin: 0 auto; box-sizing: border-box;
+  padding: 18px 32px 4px; color: #fff; text-align: left;
+  font-size: 13px; line-height: 1.6; font-weight: 650;
+}
+.footer-copy { color: #fff; border-top-color: rgba(255,255,255,0.45); }
+.footer-copy a { color: #fff; text-decoration: underline; }
+@media (max-width: 700px) { .footer-note { padding: 16px 20px 2px; } }
+
+/* Two policy pages only: Policy and Privacy, each with two clear parts. */
+.policy-group { margin-top: 34px; }
+.policy-group-title { margin: 0 0 16px; font-size: 26px; color: #000; text-align: left; }

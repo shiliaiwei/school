@@ -35,10 +35,8 @@ Sitemap: https://snpis.eu.cc/sitemap.xml
 - [Key Stages](https://snpis.eu.cc/key-stages): Kindergarten to secondary pathway by age and year group. Years 12-13 AS/A Level style pathway is demo only and subject to license and approval.
 - [School Calendar](https://snpis.eu.cc/school-calendar): Demo full-year academic calendar. Official dates are confirmed by the school office.
 - [Facilities and Partnerships](https://snpis.eu.cc/facilities-partnerships): Facilities, attendant, helmet safety, partnerships and demo student insurance option.
-- [School Policy](https://snpis.eu.cc/school-policy): Enrollment, fees, refund, attendance, conduct, health, safety and authorized collection.
-- [School Privacy](https://snpis.eu.cc/school-privacy): Student records, parent contact, safety, photos, sharing, security and parent rights.
-- [Website Terms](https://snpis.eu.cc/website-terms): Website use, demo content, online forms, future accounts and content ownership.
-- [Website Privacy](https://snpis.eu.cc/website-privacy): Website forms, cookies, technical data, sharing, security and visitor rights.
+- [Policy](https://snpis.eu.cc/policy): School policy and website terms. Enrollment, fees, refund, attendance, conduct, health, safety, authorized collection and website use.
+- [Privacy](https://snpis.eu.cc/privacy): School privacy and website privacy. Student records, parent contact, photos, forms, cookies, security and parent rights.
 
 ## Parent questions
 

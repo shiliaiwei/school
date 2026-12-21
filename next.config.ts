@@ -33,8 +33,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      { source: "/privacy-policy", destination: "/school-privacy", permanent: true },
-      { source: "/terms-of-service", destination: "/school-policy", permanent: true },
+      { source: "/privacy-policy", destination: "/privacy", permanent: true },
+      { source: "/terms-of-service", destination: "/policy", permanent: true },
+      { source: "/school-policy", destination: "/policy", permanent: true },
+      { source: "/website-terms", destination: "/policy", permanent: true },
+      { source: "/school-privacy", destination: "/privacy", permanent: true },
+      { source: "/website-privacy", destination: "/privacy", permanent: true },
     ];
   },
   async headers() {

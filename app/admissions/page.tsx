@@ -54,7 +54,7 @@ export default function AdmissionsPage() {
           ))}
         </div>
         <div className="policy-actions">
-          <Link href="/school-privacy">Read School Privacy</Link>
+          <Link href="/privacy">Read Privacy</Link>
           <Link href="/key-stages">View Key Stages</Link>
         </div>
       </Section>

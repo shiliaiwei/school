@@ -3,7 +3,7 @@ import Link from "next/link";
 import { site } from "@/data/site";
 
 const columns = [
-  { title: "About", links: [["Founder Message", "/about#founder"], ["Mission and Values", "/about#mission"], ["School Structure", "/about#structure"], ["Our Teachers", "/about#teachers"], ["School Policy", "/school-policy"], ["School Privacy", "/school-privacy"]] },
+  { title: "About", links: [["Founder Message", "/about#founder"], ["Mission and Values", "/about#mission"], ["School Structure", "/about#structure"], ["Our Teachers", "/about#teachers"], ["Policy", "/policy"], ["Privacy", "/privacy"]] },
   { title: "Academics", links: [["Kindergarten", "/academics#kindergarten"], ["Primary Grades 1-6", "/academics#primary"], ["Secondary Grades 7-12", "/academics#secondary"], ["English and Computer", "/academics#english"], ["Key Stages", "/key-stages"], ["School Calendar", "/school-calendar"]] },
   { title: "Admissions", links: [["How to Enroll", "/admissions#enroll"], ["Requirements", "/admissions#requirements"], ["Demo Fees", "/admissions#fees"], ["Enrollment Forms", "/admissions#forms"], ["Book a Tour", "/book-tour"], ["Campus View", "/campus-view"]] },
   { title: "Student Life", links: [["Playground and Sport", "/student-life#outdoor"], ["Library", "/library"], ["School Shop", "/shop"], ["News and Events", "/news"], ["Facilities", "/facilities-partnerships"]] },
@@ -41,9 +41,10 @@ export function Footer() {
           </nav>
         ))}
       </div>
+      <p className="footer-note">Demo learning project, not an official school website and not made at the school&apos;s request. Built to learn web development and help the school reach more people.</p>
       <div className="footer-copy">
         <span>© 2026 SNP International School. All rights reserved.</span>
-        <span><Link href="/website-terms">Website Terms</Link> · <Link href="/website-privacy">Website Privacy</Link></span>
+        <span><Link href="/policy">Policy</Link> · <Link href="/privacy">Privacy</Link></span>
         <span>Prasat Bakong · Siem Reap · Cambodia</span>
       </div>
     </footer>

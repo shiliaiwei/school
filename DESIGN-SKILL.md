@@ -117,10 +117,17 @@ Read this file before changing the SNP website. These are the owner rules.
 
 ## Policy, admissions, calendar and key stages
 
-- Four separate policy pages: School Policy, School Privacy, Website Terms,
-  Website Privacy. School pages cover students and campus. Website pages cover
-  this website, forms, cookies and accounts only. Never mix them into one page.
-- School Privacy page uses standard education wording for student records, parent
+- Only two policy pages: Policy (`/policy`) and Privacy (`/privacy`).
+  Policy page has two clear parts: School Policy, then Website Terms.
+  Privacy page has two clear parts: School Privacy, then Website Privacy.
+  Old four routes redirect to these two pages. Never add more policy pages.
+- Footer background is solid blue sky `#0284C7`, white text, no gradient.
+  `SINCE 2013` is white in the footer only for contrast; header stays blue sky.
+  Logo in footer stays clean, never add any element to it.
+- Footer bottom carries the short demo disclaimer note: demo learning project,
+  not an official school website, not made at the school request, built to
+  learn web development and help the school reach more people.
+- Privacy page uses standard education wording for student records, parent
   contact, safety, photos, sharing, security, retention and parent rights.
 - Admissions shows enrollment meaning, academic background, required documents,
   placement checkpoint, returning-student re-enrollment, policy highlights and refund.

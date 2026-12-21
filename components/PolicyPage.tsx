@@ -9,11 +9,11 @@ type PolicySection = {
 };
 
 const policyLinks = [
-  ["School Policy", "/school-policy"],
-  ["School Privacy", "/school-privacy"],
-  ["Website Terms", "/website-terms"],
-  ["Website Privacy", "/website-privacy"],
+  ["Policy", "/policy"],
+  ["Privacy", "/privacy"],
 ] as const;
+
+type PolicyGroup = { heading: string; sections: readonly PolicySection[] };
 
 export function PolicyPage({
   kicker,
@@ -21,7 +21,7 @@ export function PolicyPage({
   heroText,
   heading,
   intro,
-  sections,
+  groups,
   currentPath,
   promiseKicker,
   promiseTitle,
@@ -32,7 +32,7 @@ export function PolicyPage({
   heroText: string;
   heading: string;
   intro: string;
-  sections: readonly PolicySection[];
+  groups: readonly PolicyGroup[];
   currentPath: string;
   promiseKicker: string;
   promiseTitle: string;
@@ -52,17 +52,22 @@ export function PolicyPage({
             <span>{site.campus}, {site.address}</span>
           </div>
         </div>
-        <div className="policy-list">
-          {sections.map((section) => (
-            <article className="policy-card" key={section.title}>
-              <h3>{section.title}</h3>
-              <p>{section.text}</p>
-              <ul>
-                {section.points.map((point) => <li key={point}>{point}</li>)}
-              </ul>
-            </article>
-          ))}
-        </div>
+        {groups.map((group) => (
+          <div className="policy-group" key={group.heading}>
+            <h3 className="policy-group-title">{group.heading}</h3>
+            <div className="policy-list">
+              {group.sections.map((section) => (
+                <article className="policy-card" key={`${group.heading}-${section.title}`}>
+                  <h3>{section.title}</h3>
+                  <p>{section.text}</p>
+                  <ul>
+                    {section.points.map((point) => <li key={point}>{point}</li>)}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
         <div className="policy-actions">
           {policyLinks
             .filter(([, href]) => href !== currentPath)
