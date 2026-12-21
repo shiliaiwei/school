@@ -124,9 +124,14 @@ Read this file before changing the SNP website. These are the owner rules.
 - Footer background is solid blue sky `#0284C7`, white text, no gradient.
   `SINCE 2013` is white in the footer only for contrast; header stays blue sky.
   Logo in footer stays clean, never add any element to it.
-- Footer bottom carries the short demo disclaimer note: demo learning project,
-  not an official school website, not made at the school request, built to
-  learn web development and help the school reach more people.
+- Notice is a center popup. Red only on the Notice word, no other red,
+  no shadow. Text starts from the left. It never shows on homepage entry;
+  it shows only after scrolling into the Welcome section, once per session,
+  and the user can close it. One simple sentence only: developer learning
+  project, not an official school website, and for more information or to
+  negotiate, please contact the developer. Never use student, sell or price wording in the Notice.
+  Below it: Contact the developer with the developer email. That email is
+  developer only, not school contact.
 - Privacy page uses standard education wording for student records, parent
   contact, safety, photos, sharing, security, retention and parent rights.
 - Admissions shows enrollment meaning, academic background, required documents,
@@ -148,3 +153,17 @@ Read this file before changing the SNP website. These are the owner rules.
   only, subject to school license, approved curriculum, staffing and confirmation.
 - Tables must be responsive: full table on PC, readable stacked rows on phone,
   no horizontal page overflow and no overlapping text.
+- Footer links never use underline, in any state (normal, hover, focus, active).
+- Footer labels stay short and easy: Founder, Mission, Structure, Teachers,
+  Primary 1-6, Secondary 7-12, Enroll, Documents, Forms, Tour, Campus, Shop, News.
+- School contact email stays the school Gmail in footer, Contact page,
+  forms and Policy/Privacy. Owner email `info@snpinternationalschool.tech`
+  appears only in the Notice popup, labeled Contact the developer.
+  Footer bottom line: Policy, Privacy, Contact (school email link).
+- Footer design is premium blue sky: solid `#0284C7`, generous spacing, white
+  heading accent bar under each column title, balanced brand/contact/link columns,
+  center Notice popup after Welcome scroll, red only on the Notice word.
+
+- News is simple: `/news` shows three article cards linking to static article
+  pages, plus one School Story page and one Events page. Keep article text
+  short, left aligned and easy for parents. Do not invent news facts.

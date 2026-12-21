@@ -48,7 +48,7 @@ export function PolicyPage({
           <p>{intro}</p>
           <div className="policy-note">
             <strong>School office contact</strong>
-            <span>{site.phone} · {site.email}</span>
+            <span>{site.phone} · <a href={`mailto:${site.email}`}>{site.email}</a></span>
             <span>{site.campus}, {site.address}</span>
           </div>
         </div>

@@ -30,7 +30,9 @@ Sitemap: https://snpis.eu.cc/sitemap.xml
 - [Student Life](https://snpis.eu.cc/student-life): Playground, garden, sport and achievements.
 - [Library](https://snpis.eu.cc/library): Quiet reading, research, study and discovery.
 - [School Shop](https://snpis.eu.cc/shop): Boys and girls uniform, backpack, books, art, science, sport and school equipment. Prices: ask the school office.
-- [News](https://snpis.eu.cc/news): School stories, events and achievements.
+- [News](https://snpis.eu.cc/news): Three simple school news articles.
+- [School Story](https://snpis.eu.cc/news/school-story): A love of learning at SNP.
+- [Events](https://snpis.eu.cc/news/events): Culture, awards, open day and school tour.
 - [Contact](https://snpis.eu.cc/contact): Phone, email, address and opening hours.
 - [Key Stages](https://snpis.eu.cc/key-stages): Kindergarten to secondary pathway by age and year group. Years 12-13 AS/A Level style pathway is demo only and subject to license and approval.
 - [School Calendar](https://snpis.eu.cc/school-calendar): Demo full-year academic calendar. Official dates are confirmed by the school office.

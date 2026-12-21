@@ -11,6 +11,7 @@ export const site = {
   phone2: "+855 (0) 93 466 578",
   phone2Href: "tel:+85593466578",
   email: "snpisdirector@gmail.com",
+  infoEmail: "info@snpinternationalschool.tech",
   address: "Kouk Thnout Village, Kandaek Commune, Prasat Bakong District, Siem Reap, Cambodia.",
   campus: "SNP Trapeang Tim Campus",
   directionsUrl: "https://www.google.com/maps/search/?api=1&query=SNP+International+School+Prasat+Bakong+Siem+Reap",
@@ -83,8 +84,9 @@ export const navLinks: readonly NavLink[] = [
   {
     label: "News", href: "/news",
     children: [
-      { label: "School Stories", href: "/news#stories", text: "Latest at SNP" },
-      { label: "Events", href: "/news#events", text: "Join us on campus" },
+      { label: "Latest News", href: "/news", text: "Read school articles" },
+      { label: "School Story", href: "/news/school-story", text: "A love of learning" },
+      { label: "Events", href: "/news/events", text: "Join us on campus" },
     ],
   },
   {
@@ -103,4 +105,6 @@ export const routes = [
   "/", "/about", "/academics", "/admissions", "/student-life", "/news",
   "/contact", "/book-tour", "/campus-view", "/shop", "/library",
   "/policy", "/privacy", "/school-calendar", "/key-stages", "/facilities-partnerships",
+  "/news/academic-year-2026", "/news/computer-stem-learning-lab", "/news/reading-outreach",
+  "/news/school-story", "/news/events",
 ] as const;
