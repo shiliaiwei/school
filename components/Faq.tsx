@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export const schoolFaqs = [
   {
     question: "Where is SNP International School in Siem Reap?",
@@ -55,13 +53,6 @@ export function Faq() {
             </details>
           ))}
         </div>
-        <nav className="seo-internal-links" aria-label="Explore SNP International School">
-          <Link href="/academics">Kindergarten to Grade 12</Link>
-          <Link href="/admissions">Admissions and enrollment</Link>
-          <Link href="/book-tour">Book a campus tour</Link>
-          <Link href="/campus-view">Campus in Prasat Bakong</Link>
-          <Link href="/contact">Contact the school office</Link>
-        </nav>
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </div>
     </section>

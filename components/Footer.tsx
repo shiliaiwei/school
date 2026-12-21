@@ -3,10 +3,10 @@ import Link from "next/link";
 import { site } from "@/data/site";
 
 const columns = [
-  { title: "About", links: [["Founder Message", "/about#founder"], ["Mission and Values", "/about#mission"], ["School Structure", "/about#structure"], ["Our Teachers", "/about#teachers"]] },
-  { title: "Academics", links: [["Kindergarten", "/academics#kindergarten"], ["Primary Grades 1-6", "/academics#primary"], ["Secondary Grades 7-12", "/academics#secondary"], ["English and Computer", "/academics#english"]] },
-  { title: "Admissions", links: [["How to Enroll", "/admissions#enroll"], ["Inquire Now", "/admissions#inquire"], ["Book a Tour", "/book-tour"], ["Campus View", "/campus-view"]] },
-  { title: "Student Life", links: [["Playground and Sport", "/student-life#outdoor"], ["Library", "/library"], ["School Shop", "/shop"], ["News and Events", "/news"]] },
+  { title: "About", links: [["Founder Message", "/about#founder"], ["Mission and Values", "/about#mission"], ["School Structure", "/about#structure"], ["Our Teachers", "/about#teachers"], ["School Policy", "/school-policy"], ["School Privacy", "/school-privacy"]] },
+  { title: "Academics", links: [["Kindergarten", "/academics#kindergarten"], ["Primary Grades 1-6", "/academics#primary"], ["Secondary Grades 7-12", "/academics#secondary"], ["English and Computer", "/academics#english"], ["Key Stages", "/key-stages"], ["School Calendar", "/school-calendar"]] },
+  { title: "Admissions", links: [["How to Enroll", "/admissions#enroll"], ["Requirements", "/admissions#requirements"], ["Demo Fees", "/admissions#fees"], ["Enrollment Forms", "/admissions#forms"], ["Book a Tour", "/book-tour"], ["Campus View", "/campus-view"]] },
+  { title: "Student Life", links: [["Playground and Sport", "/student-life#outdoor"], ["Library", "/library"], ["School Shop", "/shop"], ["News and Events", "/news"], ["Facilities", "/facilities-partnerships"]] },
 ] as const;
 
 export function Footer() {
@@ -43,6 +43,7 @@ export function Footer() {
       </div>
       <div className="footer-copy">
         <span>© 2026 SNP International School. All rights reserved.</span>
+        <span><Link href="/website-terms">Website Terms</Link> · <Link href="/website-privacy">Website Privacy</Link></span>
         <span>Prasat Bakong · Siem Reap · Cambodia</span>
       </div>
     </footer>

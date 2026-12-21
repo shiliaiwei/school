@@ -112,3 +112,31 @@ Read this file before changing the SNP website. These are the owner rules.
 - Push means push to GitHub only. Vercel auto-deploys https://snpis.eu.cc.
 - Never deploy directly to Vercel.
 - Watch CI, verify live pages, and report repo, commit, CI, and live domain.
+
+
+## Policy, admissions, calendar and key stages
+
+- Four separate policy pages: School Policy, School Privacy, Website Terms,
+  Website Privacy. School pages cover students and campus. Website pages cover
+  this website, forms, cookies and accounts only. Never mix them into one page.
+- School Privacy page uses standard education wording for student records, parent
+  contact, safety, photos, sharing, security, retention and parent rights.
+- Admissions shows enrollment meaning, academic background, required documents,
+  placement checkpoint, returning-student re-enrollment, policy highlights and refund.
+- Required documents include previous report, student photos, birth certificate or
+  passport copy, vaccination or health record, parent or guardian identification,
+  and authorized pickup details for mother, father, guardian or nanny.
+- Fee table is demo only and must stay clearly labeled demo price. Columns: key
+  stage, year group, registration fee, annual enrollment fee, half day tuition,
+  full day tuition and consumables. Never present demo prices as a real offer.
+- Primary, secondary/high school and returning-student enrollment forms are
+  different. PDF download is future work until real approved PDF files exist.
+- Partnership and facilities content must not invent named partners, insurance
+  cover or accreditation. Insurance is a demo option until provider and terms
+  are confirmed by the school office.
+- Academic calendar is demo full year until official dates are approved.
+- Key Stages page shows age, year group, full time or part time mode and
+  curriculum focus. Years 12-13 AS/A Level style pathway is demo future planning
+  only, subject to school license, approved curriculum, staffing and confirmation.
+- Tables must be responsive: full table on PC, readable stacked rows on phone,
+  no horizontal page overflow and no overlapping text.

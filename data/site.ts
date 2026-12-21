@@ -53,12 +53,17 @@ export const navLinks: readonly NavLink[] = [
       { label: "English Program", href: "/academics#english", text: "Children and General English A1-C1" },
       { label: "Computer Skills", href: "/academics#computer", text: "Typing, Office, coding and safety" },
       { label: "Class Times", href: "/academics#class-times", text: "Morning, afternoon, evening, weekend" },
+      { label: "Key Stages", href: "/key-stages", text: "Age, year group and curriculum pathway" },
+      { label: "School Calendar", href: "/school-calendar", text: "Demo full-year academic calendar" },
     ],
   },
   {
     label: "Admissions", href: "/admissions",
     children: [
       { label: "How to Enroll", href: "/admissions#enroll", text: "Six simple steps" },
+      { label: "Requirements and Documents", href: "/admissions#requirements", text: "Report, photo, passport, vaccination" },
+      { label: "Demo Fees and Refund", href: "/admissions#fees", text: "Key stage fee table, demo price" },
+      { label: "Enrollment Forms", href: "/admissions#forms", text: "Primary and high school forms" },
       { label: "Placement and Scholarships", href: "/admissions#facts", text: "Free level check, honest guidance" },
       { label: "Inquire Now", href: "/admissions#inquire", text: "Ask our school office" },
       { label: "Book a Tour", href: "/book-tour", text: "See campus, meet teachers" },
@@ -72,6 +77,7 @@ export const navLinks: readonly NavLink[] = [
       { label: "Achievements", href: "/student-life#achievements", text: "Proud student moments" },
       { label: "Library", href: "/library", text: "Quiet reading and research" },
       { label: "School Shop", href: "/shop", text: "Uniform and school equipment" },
+      { label: "Facilities and Partnerships", href: "/facilities-partnerships", text: "Safety, attendant, helmet, insurance" },
     ],
   },
   {
@@ -87,6 +93,10 @@ export const navLinks: readonly NavLink[] = [
       { label: "Contact Us", href: "/contact", text: "Phone, email and address" },
       { label: "Book a Tour", href: "/book-tour", text: "Visit SNP campus" },
       { label: "Get Directions", href: "/campus-view", text: "Prasat Bakong, Siem Reap" },
+      { label: "School Policy", href: "/school-policy", text: "Enrollment, fees and safety" },
+      { label: "School Privacy", href: "/school-privacy", text: "Student and parent information" },
+      { label: "Website Terms", href: "/website-terms", text: "Using this website" },
+      { label: "Website Privacy", href: "/website-privacy", text: "Forms, cookies and website data" },
     ],
   },
 ];
@@ -94,4 +104,5 @@ export const navLinks: readonly NavLink[] = [
 export const routes = [
   "/", "/about", "/academics", "/admissions", "/student-life", "/news",
   "/contact", "/book-tour", "/campus-view", "/shop", "/library",
+  "/school-policy", "/school-privacy", "/website-terms", "/website-privacy", "/school-calendar", "/key-stages", "/facilities-partnerships",
 ] as const;
