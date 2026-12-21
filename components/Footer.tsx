@@ -41,14 +41,6 @@ export function Footer() {
           </nav>
         ))}
       </div>
-      <nav className="footer-sitelinks" aria-label="SNP International School main pages">
-        <Link href="/admissions">Admissions and Enrollment</Link>
-        <Link href="/academics">Kindergarten to Grade 12</Link>
-        <Link href="/book-tour">Book a School Tour</Link>
-        <Link href="/about">About Our School</Link>
-        <Link href="/campus-view">Campus View</Link>
-        <Link href="/contact">Contact</Link>
-      </nav>
       <div className="footer-copy">
         <span>© 2026 SNP International School. All rights reserved.</span>
         <span>Prasat Bakong · Siem Reap · Cambodia</span>

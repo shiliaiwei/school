@@ -79,9 +79,8 @@ export function Header() {
         <Link className="brand" href="/" prefetch scroll aria-label="SNP International School home" onPointerEnter={warm("/")} onTouchStart={warm("/")}>
           <Image quality={92} src={site.logo} alt="SNP International School logo" width={54} height={54} priority />
           <span className="brand-text">
-            <strong>SNP</strong>
-            <span>International School</span>
-            <small><span>Cambodia · </span><b className="brand-since">Since 2013</b></small>
+            <strong>SNP <span>International School</span></strong>
+            <small><span>Cambodia · </span><b className="brand-since">SINCE 2013</b></small>
           </span>
         </Link>
 
