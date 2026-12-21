@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CardGrid, CtaBand, PageHero, Section, SectionHeading, Timeline } from "@/components/Sections";
 import { achievements, lifeCards, outdoorCards } from "@/data/content";
 
-export const metadata: Metadata = { title: "Student Life" };
+export const metadata = pageMetadata({ title: "Student Life at Our Siem Reap School", description: "Student life at SNP International School Siem Reap: playground, garden, sport, achievements, library and school community.", path: "/student-life", keywords: ["school sport Siem Reap", "student activities Cambodia"], image: "/images/student-life/student-life-sport.webp" });
 
 export default function StudentLifePage() {
   return (

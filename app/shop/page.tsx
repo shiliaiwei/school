@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ShopExplorer } from "@/components/ShopExplorer";
 import { CtaBand, PageHero, Section, SectionHeading } from "@/components/Sections";
 
-export const metadata: Metadata = { title: "School Shop | Uniform and Learning Equipment", description: "SNP school shop: uniform, tie, belt, backpack, books, art, science, sport and daily school equipment. Ask the school office.", alternates: { canonical: "/shop" } };
+export const metadata = pageMetadata({ title: "School Uniform and Equipment Shop in Siem Reap", description: "SNP International School shop in Siem Reap: boys and girls uniform, backpack, books, art, science, sport and daily school equipment. Ask the school office.", path: "/shop", keywords: ["school uniform Siem Reap", "school shop Cambodia"], image: "/images/shop/shop-hero.webp" });
 
 export default function ShopPage() {
   return (

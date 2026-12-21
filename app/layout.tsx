@@ -9,7 +9,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: site.name, template: `%s | ${site.name}` },
+  title: { default: "SNP International School Siem Reap", template: `%s | ${site.name}` },
   description: site.description,
   applicationName: site.name,
   authors: [{ name: site.name, url: site.url }],
@@ -41,13 +41,13 @@ export const metadata: Metadata = {
     title: site.name,
     description: site.description,
     url: site.url,
-    images: [{ url: "/images/home/home-hero-campus.webp", alt: "SNP International School campus" }],
+    images: [{ url: "/images/home/cover-walk-school.webp", alt: "SNP International School Siem Reap students in uniform walking to school" }],
   },
   twitter: {
     card: "summary_large_image",
     title: site.name,
     description: site.description,
-    images: ["/images/home/home-hero-campus.webp"],
+    images: ["/images/home/cover-walk-school.webp"],
   },
 };
 

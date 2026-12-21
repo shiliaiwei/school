@@ -3,6 +3,8 @@ import Link from "next/link";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { CardGrid, CtaBand, Section, SectionHeading } from "@/components/Sections";
 import { WelcomeCta } from "@/components/WelcomeCta";
+import { Faq } from "@/components/Faq";
+import { pageMetadata } from "@/lib/seo";
 import { programs } from "@/data/content";
 import { site } from "@/data/site";
 
@@ -27,6 +29,15 @@ const stats = [
   ["Safe", "Caring community"],
 ] as const;
 
+export const metadata = pageMetadata({
+  title: "SNP International School Siem Reap",
+  description: "SNP International School Siem Reap, Cambodia: kindergarten, Grades 1 to 12, English, Khmer and computer skills. Safe, caring quality education since 2013. Book a tour.",
+  path: "/",
+  keywords: ["kindergarten Siem Reap", "primary school Siem Reap", "secondary school Siem Reap", "English school Siem Reap", "computer skills Cambodia", "Prasat Bakong school"],
+  image: "/images/home/cover-walk-school.webp",
+  imageAlt: "SNP International School Siem Reap students in uniform walking to school",
+});
+
 export default function HomePage() {
   return (
     <>
@@ -35,7 +46,7 @@ export default function HomePage() {
       <section className="quality" aria-label="Quality education">
         <div className="quality-inner quality-one-line">
           <small className="kicker">Our Principal Goal</small>
-          <h2>Provide quality education, develop strong English and digital skills, build discipline and confidence.</h2>
+          <h1>SNP International School Siem Reap</h1><p className="quality-goal">Provide quality education, develop strong English and digital skills, build discipline and confidence.</p>
         </div>
       </section>
 
@@ -140,6 +151,7 @@ export default function HomePage() {
         </div>
       </Section>
 
+      <Faq />
       <CtaBand />
     </>
   );

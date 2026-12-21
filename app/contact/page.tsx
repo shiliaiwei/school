@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { MailForm, MessageField, TextField } from "@/components/MailForm";
 import { CtaBand, PageHero, Section } from "@/components/Sections";
 import { site } from "@/data/site";
 
-export const metadata: Metadata = { title: "Contact Us" };
+export const metadata = pageMetadata({ title: "Contact Our School in Siem Reap, Cambodia", description: "Contact SNP International School in Prasat Bakong, Siem Reap, Cambodia. Phone, email, address, opening hours and admissions help.", path: "/contact", keywords: ["school contact Siem Reap", "SNP school phone"], image: "/images/campus/campus-welcome.webp" });
 
 export default function ContactPage() {
   return (

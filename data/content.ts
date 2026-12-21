@@ -1,4 +1,3 @@
-import { kindergartenImage, primaryImage, secondaryImage } from "./k12Images";
 
 export type Card = { kicker: string; title: string; text: string; image?: string; alt?: string; points?: string[] };
 
@@ -136,9 +135,9 @@ export const scheduleOptions: ProgramOption[] = [
 ];
 
 export const k12Pathways: Card[] = [
-  { kicker: "Kindergarten", title: "Kindergarten", text: "Play, English and Khmer language, social confidence and a love of learning.", image: kindergartenImage, alt: "SNP kindergarten children learning through play" },
-  { kicker: "Grades 1 to 6", title: "Primary School", text: "Strong English and Khmer, reading, writing, mathematics, character and confidence.", image: primaryImage, alt: "SNP primary students reading together" },
-  { kicker: "Grades 7 to 12", title: "Secondary School", text: "Knowledge, English, computer skills, teamwork and preparation for the future.", image: secondaryImage, alt: "SNP secondary students in computer and science learning" },
+  { kicker: "Kindergarten", title: "Kindergarten", text: "Play, English and Khmer language, social confidence and a love of learning.", image: "/images/academics/academics-kindergarten.webp", alt: "SNP kindergarten children learning through play" },
+  { kicker: "Grades 1 to 6", title: "Primary School", text: "Strong English and Khmer, reading, writing, mathematics, character and confidence.", image: "/images/academics/academics-primary.webp", alt: "SNP primary students reading together" },
+  { kicker: "Grades 7 to 12", title: "Secondary School", text: "Knowledge, English, computer skills, teamwork and preparation for the future.", image: "/images/academics/academics-secondary.webp", alt: "SNP secondary students in computer and science learning" },
 ];
 
 export const libraryActivities = [

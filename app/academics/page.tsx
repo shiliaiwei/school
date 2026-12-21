@@ -1,13 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CardGrid, CtaBand, PageHero, Section, SectionHeading } from "@/components/Sections";
 import { academicPrograms, classTimes, englishLevels, k12Pathways } from "@/data/content";
 
-export const metadata: Metadata = {
-  title: "Academics | Kindergarten, Grades 1-12, English and Computer",
-  description: "SNP International School academics in Siem Reap: kindergarten, primary Grades 1-6, secondary Grades 7-12, English A1-C1 and computer skills.",
-  keywords: ["kindergarten Siem Reap", "primary school Siem Reap", "secondary school Cambodia", "Grades 1 to 12", "English program Cambodia", "computer skills school"],
-  alternates: { canonical: "/academics" },
-};
+export const metadata = pageMetadata({ title: "Kindergarten to Grade 12 Academics in Siem Reap", description: "SNP International School academics in Siem Reap: kindergarten, primary Grades 1-6, secondary Grades 7-12, English A1-C1 and computer skills.", path: "/academics", keywords: ["kindergarten Siem Reap", "primary school Siem Reap", "secondary school Cambodia", "English program Cambodia"], image: "/images/academics/academics-children.webp" });
 
 export default function AcademicsPage() {
   return (

@@ -3,13 +3,10 @@
 import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 
-import { heroImage1 } from "@/data/heroImage1";
-import { heroImage2 } from "@/data/heroImage2";
-import { heroImage3 } from "@/data/heroImage3";
 const slides = [
-  { src: heroImage1, alt: "SNP uniform kids walk to school group activity" },
-  { src: heroImage2, alt: "SNP group students garden science and art activities" },
-  { src: heroImage3, alt: "SNP group students classroom learning activity" },
+  { src: "/images/home/cover-walk-school.webp", alt: "SNP International School Siem Reap uniform students walking to school" },
+  { src: "/images/home/home-hero-student-life.webp", alt: "SNP International School students in garden science and art activities" },
+  { src: "/images/home/home-hero-classroom.webp", alt: "SNP International School students learning in the classroom" },
 ];
 
 export function HeroCarousel() {
@@ -27,7 +24,7 @@ export function HeroCarousel() {
     <section className="hero" aria-label="SNP campus photos">
       {slides.map((slide, slideIndex) => (
         <div className={slideIndex === index ? "hero-slide on" : "hero-slide"} key={slide.alt} aria-hidden={slideIndex !== index}>
-          <Image unoptimized src={slide.src} alt={slide.alt} fill priority={slideIndex === 0} sizes="100vw" />
+          <Image quality={90} src={slide.src} alt={slide.alt} fill priority={slideIndex === 0} fetchPriority={slideIndex === 0 ? "high" : "auto"} loading={slideIndex === 0 ? "eager" : "lazy"} sizes="100vw" />
         </div>
       ))}
       <button type="button" className="hero-arrow hero-arrow-left" aria-label="Previous photo" onClick={() => go(index - 1)}>‹</button>

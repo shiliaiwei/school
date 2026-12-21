@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { CtaBand, Facts, PageHero, Section, SectionHeading } from "@/components/Sections";
 import { campusGallery } from "@/data/content";
 import { site } from "@/data/site";
 
-export const metadata: Metadata = { title: "Campus View" };
+export const metadata = pageMetadata({ title: "School Campus in Prasat Bakong, Siem Reap", description: "View SNP International School Trapeang Tim Campus in Prasat Bakong, Siem Reap, Cambodia. Campus photos, address and directions.", path: "/campus-view", keywords: ["school campus Siem Reap", "Prasat Bakong school"], image: "/images/campus/campus-main.webp" });
 
 export default function CampusViewPage() {
   return (

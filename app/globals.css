@@ -1056,3 +1056,14 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   stroke-linecap: round; stroke-linejoin: round;
 }
 .select-button.open .select-chevron { transform: rotate(180deg); background: #147a08; }
+
+/* SEO home heading, FAQ and internal links */
+.quality-inner h1 { color: #000; font-size: clamp(38px, 5vw, 64px); line-height: 1.05; margin: 12px auto; max-width: 980px; text-align: center; }
+.quality-goal { color: #000; font-size: clamp(20px, 2.4vw, 30px); font-weight: 800; line-height: 1.45; margin: 0 auto; max-width: 920px; text-align: center; }
+.faq-list { max-width: 900px; margin: 0 auto; border-top: 1px solid #e5e7eb; }
+.faq-list details { border-bottom: 1px solid #e5e7eb; padding: 20px 4px; }
+.faq-list summary { color: #000; cursor: pointer; font-size: 20px; font-weight: 900; line-height: 1.4; text-align: left; }
+.faq-list p { color: #334155; font-size: 17px; font-weight: 600; line-height: 1.7; margin: 12px 0 0; text-align: left; }
+.seo-internal-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 30px; }
+.seo-internal-links a { border: 1px solid #147a08; border-radius: 999px; color: #147a08; font-weight: 900; padding: 11px 18px; }
+.seo-internal-links a:hover, .seo-internal-links a:focus-visible { background: #147a08; color: #fff; outline: none; }

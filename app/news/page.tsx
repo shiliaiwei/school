@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CardGrid, CtaBand, PageHero, Section, SectionHeading, Timeline } from "@/components/Sections";
 import { events, newsStories } from "@/data/content";
 
-export const metadata: Metadata = { title: "News" };
+export const metadata = pageMetadata({ title: "School News and Events in Siem Reap", description: "SNP International School Siem Reap news, school stories, events, achievements and community announcements for parents.", path: "/news", keywords: ["school news Siem Reap", "school events Cambodia"], image: "/images/news/news-academic-year.webp" });
 
 export default function NewsPage() {
   return (

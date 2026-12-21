@@ -1,16 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { MailForm, MessageField, ProgramField, SelectField, TextField } from "@/components/MailForm";
 import { CardGrid, CtaBand, PageHero, Section, SectionHeading, Steps } from "@/components/Sections";
 import { admissionsFacts, applicationChecklist, enrollSteps, intakeHighlights, programOptions, scheduleOptions } from "@/data/content";
 import { site } from "@/data/site";
 
-export const metadata: Metadata = {
-  title: "Admissions | Kindergarten to Grade 12 Enrollment",
-  description: "Admissions open at SNP International School Cambodia in Siem Reap. Six simple enrollment steps, free placement check, kindergarten to Grade 12, English and computer programs.",
-  keywords: ["international school Cambodia admissions", "school admissions Siem Reap", "enroll kindergarten Cambodia", "Grade 1 admission", "Grade 12 enrollment", "international school enrollment"],
-  alternates: { canonical: "/admissions" },
-};
+export const metadata = pageMetadata({ title: "School Admissions and Enrollment in Siem Reap", description: "Admissions open at SNP International School Cambodia in Siem Reap. Six simple enrollment steps, free placement check, kindergarten to Grade 12, English and computer programs.", path: "/admissions", keywords: ["international school Cambodia admissions", "school admissions Siem Reap", "enroll kindergarten Cambodia"], image: "/images/campus/campus-welcome.webp" });
 
 export default function AdmissionsPage() {
   return (

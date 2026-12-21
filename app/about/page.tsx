@@ -1,18 +1,18 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { CardGrid, CtaBand, Facts, PageHero, Section, SectionHeading } from "@/components/Sections";
 import { values } from "@/data/content";
-import { headOfSchool, principal, schoolOffice, teachers } from "@/data/structureImages";
 import { staffList, teacherList } from "@/data/people";
-import { founderImage } from "@/data/founderImage";
-import { academicLead, studentSupport } from "@/data/boardImages";
+const headOfSchool = "/images/structure/head-of-school.webp";
+const principal = "/images/structure/principal.webp";
+const schoolOffice = "/images/structure/school-office.webp";
+const teachers = "/images/structure/teachers.webp";
+const founderImage = "/images/about/about-founder-office-v2.webp";
+const academicLead = "/images/structure/structure-academicLead.webp";
+const studentSupport = "/images/structure/structure-studentSupport.webp";
 
-export const metadata: Metadata = {
-  title: "About Us | Founder, Teachers and School Structure",
-  description: "About SNP International School Siem Reap since 2013: founder message, mission and values, school structure, teachers and all staff.",
-  alternates: { canonical: "/about" },
-};
+export const metadata = pageMetadata({ title: "About Our School in Siem Reap, Cambodia", description: "About SNP International School Siem Reap since 2013: founder message, mission and values, school structure, teachers and all staff.", path: "/about", keywords: ["about international school Siem Reap", "school founder Cambodia"], image: "/images/about/about-classroom.webp" });
 
 const structure = [
   ["Head of School", "School direction, quality and safety.", headOfSchool],
@@ -59,7 +59,7 @@ export default function AboutPage() {
       <Section id="founder">
         <div className="split">
           <div className="split-image">
-            <Image unoptimized src={founderImage} alt="SNP Founder and Managing Director" fill sizes="(max-width: 900px) 100vw, 50vw" />
+            <Image quality={90} src={founderImage} alt="SNP Founder and Managing Director" fill sizes="(max-width: 900px) 100vw, 50vw" />
           </div>
           <div>
             <small className="kicker">Founder</small>

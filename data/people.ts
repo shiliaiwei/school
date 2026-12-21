@@ -1,6 +1,6 @@
-import { peopleImages1 } from "./peopleImages1";
-import { peopleImages2 } from "./peopleImages2";
-const img = { ...peopleImages1, ...peopleImages2 } as Record<string, string>;
+const img = new Proxy({} as Record<string, string>, {
+  get: (_target, key) => `/images/people/${String(key)}.webp`,
+});
 export const teacherList = [
   { role: "English Teacher · Children Program", image: img["teacher-01"] },
   { role: "English Teacher · Children Program", image: img["teacher-02"] },

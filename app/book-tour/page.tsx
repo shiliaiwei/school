@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { DateField, MailForm, ProgramField, TextField } from "@/components/MailForm";
 import { CtaBand, Facts, PageHero, Section, SectionHeading, Steps } from "@/components/Sections";
 import { programOptions, tourSteps } from "@/data/content";
 import { site } from "@/data/site";
 
-export const metadata: Metadata = { title: "Book a Tour" };
+export const metadata = pageMetadata({ title: "Book a School Tour in Siem Reap, Cambodia", description: "Book a tour at SNP International School Siem Reap. Walk the Prasat Bakong campus, meet teachers and ask about kindergarten to Grade 12 admissions.", path: "/book-tour", keywords: ["book school tour Siem Reap", "visit international school Cambodia"], image: "/images/book-tour/book-tour-welcome.webp" });
 
 export default function BookTourPage() {
   return (
