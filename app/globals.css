@@ -69,7 +69,7 @@ img { max-width: 100%; }
 .quick-links a:hover { opacity: 0.72; }
 .quick-links svg { width: 20px; height: 20px; }
 .brand { display: flex; align-items: center; gap: 12px; color: #000; }
-.brand img { width: 54px; height: 54px; border-radius: 50%; object-fit: contain; background: #fff; padding: 3px; }
+.brand img { width: 54px; height: 54px; object-fit: contain; }
 .brand-text strong { display: block; font-family: var(--font-noto), "Noto Sans", sans-serif; font-size: 24px; letter-spacing: 0.06em; line-height: 1; }
 .brand-text span { display: block; margin-top: 4px; font-size: 9px; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; }
 .brand-text small { display: block; margin-top: 3px; font-size: 8px; letter-spacing: 0.18em; text-transform: uppercase; }
@@ -191,7 +191,7 @@ img { max-width: 100%; }
   box-shadow: var(--shadow);
   max-width: calc(100% - 44px);
 }
-.trust-badge img { width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: contain; }
+.trust-badge img { width: 48px; height: 48px; flex: none; object-fit: contain; }
 .trust-badge strong { display: block; color: var(--royal); }
 .trust-badge span { color: var(--muted); font-size: 13px; }
 .welcome-actions { display: grid; gap: 16px; }
@@ -361,7 +361,7 @@ img { max-width: 100%; }
 .cta-band a:hover { transform: translateY(-2px); }
 .site-footer { background: var(--royal); color: #fff; }
 .footer-grid { max-width: 1240px; margin: 0 auto; padding: 58px 28px 42px; display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 34px; }
-.footer-brand img { width: 64px; height: 64px; border-radius: 50%; object-fit: contain; background: #fff; padding: 4px; }
+.footer-brand img { width: 64px; height: 64px; object-fit: contain; }
 .footer-brand p { line-height: 1.65; opacity: 0.9; }
 .site-footer h4 { margin: 4px 0 16px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
 .site-footer .footer-grid a { display: block; padding: 5px 0; opacity: 0.9; }
@@ -548,7 +548,7 @@ section[id], div[id] { scroll-margin-top: 118px; }
 .site-footer { background: #07152e; color: #fff; }
 .footer-top { max-width: 1280px; margin: 0 auto; padding: 64px 28px 44px; display: grid; grid-template-columns: 1.5fr 1.2fr repeat(4, 0.85fr); gap: 36px; }
 .footer-brand-row { display: flex; align-items: center; gap: 14px; }
-.footer-brand-row img { width: 72px; height: 72px; border-radius: 50%; object-fit: contain; background: #fff; padding: 4px; }
+.footer-brand-row img { width: 72px; height: 72px; object-fit: contain; }
 .footer-brand-row strong { display: block; font-size: 30px; line-height: 1; letter-spacing: 0.06em; }
 .footer-brand-row span { display: block; margin-top: 5px; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; }
 .footer-brand-row small { display: block; margin-top: 4px; color: #b9c7dd; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
@@ -876,18 +876,9 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .calendar-panel, .nav-item.open .nav-dropdown, .nav-item.open .nav-dropdown a { animation: none; }
 }
 
-/* Blue sky brand accent: Since 2013 + top header logo ring */
+/* Blue sky brand accent: SINCE 2013 words only. Never add any element to the logo. */
 :root { --sky: #0284c7; --sky-light: #38bdf8; }
-.brand img {
-  border: 2px solid var(--sky); border-radius: 50%;
-  box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--sky);
-}
-.brand-text small { color: var(--sky); font-weight: 800; }
-.footer-brand-row img {
-  border: 2px solid var(--sky-light); border-radius: 50%;
-  box-shadow: 0 0 0 3px #07152e, 0 0 0 5px var(--sky-light);
-}
-.footer-brand-row small { color: var(--sky-light); font-weight: 800; }
+.brand-text small .brand-since, .footer-brand-row small .brand-since { color: var(--sky); font-weight: 900; }
 
 /* Mobile first responsive priority. PC layout kept above 900px. */
 @media (min-width: 901px) {
@@ -1038,8 +1029,10 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { .product-dialog-backdrop { animation: none; } }
 
-/* Header brand: no ring element around logo. Only SINCE 2013 blue sky. */
-.brand img { border: 0; box-shadow: none; background: transparent; padding: 0; }
+/* Logo everywhere: no ring or any added element. Only SINCE 2013 blue sky. */
+.brand img, .footer-brand img, .footer-brand-row img, .trust-badge img {
+  border: 0; outline: 0; box-shadow: none; background: transparent; padding: 0; border-radius: 0;
+}
 .brand-text small { color: #000; }
 .brand-text small .brand-since { color: var(--sky); font-weight: 900; }
 @media (max-width: 900px) { .brand-text small { color: #000; } .brand-text small .brand-since { color: var(--sky); } }
@@ -1071,3 +1064,15 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
 /* Clear main-page links for search sitelinks structure */
 .footer-sitelinks { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center; max-width: 1280px; margin: 0 auto; padding: 20px 28px 4px; }
 .footer-sitelinks a { color: #fff; font-weight: 900; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Footer programs: one line each, including Grades 7-12 and English and Computer. */
+.footer-top { grid-template-columns: 1.35fr 1.1fr repeat(4, minmax(0, 0.95fr)); gap: 28px; }
+.footer-top nav { min-width: 0; }
+.footer-top nav a { white-space: nowrap; font-size: 14.5px; }
+@media (max-width: 1100px) { .footer-top { grid-template-columns: 1fr 1fr 1fr; } }
+@media (max-width: 700px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 24px 18px; }
+  .footer-top nav a { font-size: 13.5px; }
+}
+
+.footer-brand-row small .brand-since { display: inline; margin: 0; font-size: inherit; letter-spacing: inherit; }

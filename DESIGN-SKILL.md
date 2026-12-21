@@ -5,8 +5,9 @@ Read this file before changing the SNP website. These are the owner rules.
 ## Brand and header
 
 - Keep the SNP logo at the top center brand.
-- **Never add an element ring around the logo.** No border ring, outline ring,
-  double ring, glow ring, circle frame, shadow ring, or decorative ring element.
+- **Never add any element to the logo anywhere: header, footer, homepage, or favicon.**
+  No ring, border, outline, double ring, glow, circle frame, white circle background,
+  shadow, padding frame, or decorative element around the logo.
 - The logo image itself stays clean and visible.
 - **Only the words `SINCE 2013` use blue sky color `#0284C7`.**
 - `SNP`, `International School`, and `Cambodia` stay black.

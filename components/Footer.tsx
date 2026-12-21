@@ -16,7 +16,7 @@ export function Footer() {
         <div className="footer-brand">
           <div className="footer-brand-row">
             <Image quality={92} src={site.logo} alt="SNP logo" width={72} height={72} />
-            <div><strong>SNP</strong><span>International School</span><small>Cambodia · Since 2013</small></div>
+            <div><strong>SNP</strong><span>International School</span><small>Cambodia · <span className="brand-since">SINCE 2013</span></small></div>
           </div>
           <p>Build Yourselves Before Helping Others</p>
           <p>Quality bilingual education, strong English and digital skills, discipline and confidence.</p>

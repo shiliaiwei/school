@@ -5,7 +5,7 @@ export const site = {
   locationLine: "Cambodia · Since 2013",
   description: "SNP International School in Siem Reap, Cambodia. Kindergarten, Grades 1 to 12, English and computer skills. Safe, caring, quality education since 2013. Book a tour.",
   url: "https://snpis.eu.cc",
-  logo: "/images/brand/snp-logo.webp",
+  logo: "/images/brand/snp-logo-transparent.png",
   phone: "+855 (0) 88 22 99 472",
   phoneHref: "tel:+855882299472",
   phone2: "+855 (0) 93 466 578",
