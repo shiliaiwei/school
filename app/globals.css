@@ -988,3 +988,71 @@ h1, h2, .section-heading small, .quality-inner > .kicker { text-align: center; }
   .header-top { max-height: 64px; }
   .site-header.header-hidden .header-top { max-height: 0; }
 }
+
+/* Shop transparent PNG: stable cards, no glitch movement, detail dialog */
+.shop-categories { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.shop-categories button { flex: 0 0 auto; white-space: nowrap; transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease; }
+.product-grid { align-items: stretch; }
+.product-card { min-width: 0; }
+.product-main { display: flex; flex-direction: column; transform: none; transition: border-color 0.18s ease, background-color 0.18s ease; }
+.product-main:hover, .product-main:focus-visible { transform: none; box-shadow: none; border-color: #147a08; outline: none; }
+.product-image { flex: none; background: #fff; overflow: hidden; }
+.product-image img { object-fit: contain; object-position: center; padding: 18px; }
+.product-main p { flex: 1; }
+.product-foot { margin-top: auto; padding-top: 16px; }
+@keyframes productDialogIn { from { opacity: 0; } to { opacity: 1; } }
+.product-dialog-backdrop {
+  position: fixed; inset: 0; z-index: 120; display: grid; place-items: center;
+  padding: 22px; background: rgba(7, 21, 46, 0.62); animation: productDialogIn 0.18s ease both;
+}
+.product-dialog {
+  position: relative; width: min(980px, 100%); max-height: calc(100dvh - 44px); overflow-y: auto;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 34px;
+  border: 1px solid #e5e7eb; border-radius: 24px; background: #fff; color: #000; padding: 34px;
+}
+.product-dialog-image { position: relative; min-height: 460px; border-radius: 18px; background: #fff; overflow: hidden; }
+.product-dialog-image img { object-fit: contain; object-position: center; padding: 24px; }
+.product-dialog-copy { align-self: center; min-width: 0; }
+.product-dialog-copy > small { color: #147a08; font-size: 12px; font-weight: 900; letter-spacing: 0.2em; text-transform: uppercase; }
+.product-dialog-copy h2 { color: #000; font-size: clamp(34px, 4vw, 52px); line-height: 1.08; margin: 10px 0 14px; text-align: left; }
+.product-dialog-description { color: #334155; font-size: 18px; font-weight: 600; line-height: 1.65; margin: 0; }
+.product-dialog-rows { margin: 26px 0; border-top: 1px solid #e5e7eb; }
+.product-dialog-rows div { padding: 16px 0; border-bottom: 1px solid #e5e7eb; }
+.product-dialog-rows span { color: #147a08; font-size: 11px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; }
+.product-dialog-rows p { color: #000; font-weight: 600; line-height: 1.6; margin: 6px 0 0; }
+.product-dialog-buy { display: inline-flex; justify-content: center; width: 100%; }
+.product-dialog-close {
+  position: absolute; top: 16px; right: 16px; z-index: 2; width: 44px; height: 44px;
+  border: 1px solid #e5e7eb; border-radius: 50%; background: #fff; color: #000;
+  cursor: pointer; font-size: 28px; line-height: 1;
+}
+.product-dialog-close:hover, .product-dialog-close:focus-visible { border-color: #147a08; color: #147a08; outline: none; }
+@media (max-width: 700px) {
+  .product-image { height: 170px; }
+  .product-image img { padding: 12px; }
+  .product-dialog-backdrop { padding: 12px; align-items: end; }
+  .product-dialog { grid-template-columns: 1fr; gap: 18px; max-height: calc(100dvh - 24px); padding: 22px 18px; border-radius: 22px; }
+  .product-dialog-image { min-height: 300px; }
+  .product-dialog-image img { padding: 16px; }
+  .product-dialog-copy h2 { font-size: 34px; padding-right: 42px; }
+}
+@media (prefers-reduced-motion: reduce) { .product-dialog-backdrop { animation: none; } }
+
+/* Header brand: no ring element around logo. Only SINCE 2013 blue sky. */
+.brand img { border: 0; box-shadow: none; background: transparent; padding: 0; }
+.brand-text small { color: #000; }
+.brand-text small .brand-since { color: var(--sky); font-weight: 900; }
+@media (max-width: 900px) { .brand-text small { color: #000; } .brand-text small .brand-since { color: var(--sky); } }
+
+/* Program dropdown icon: clear, recognizable chevron */
+.select-button .select-chevron {
+  display: grid; place-items: center; width: 44px; height: 44px; flex: none;
+  border-radius: 50%; background: #0284c7; color: #fff;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+.select-button .select-chevron svg { width: 26px; height: 26px; display: block; }
+.select-button .select-chevron path {
+  fill: none; stroke: currentColor; stroke-width: 3.2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.select-button.open .select-chevron { transform: rotate(180deg); background: #147a08; }

@@ -105,7 +105,7 @@ export function SelectField({ label, name, options }: { label: string; name: str
           <strong>{selected.label}</strong>
           <small>{selected.detail}</small>
         </span>
-        <i aria-hidden="true">⌄</i>
+        <span className="select-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 9 7 7 7-7" /></svg></span>
       </button>
       {open ? (
         <div className="select-panel" id={listId} role="listbox" aria-labelledby={`${listId}-label`}>
@@ -195,7 +195,7 @@ export function DateField({ label, name }: { label: string; name: string }) {
         onClick={() => setOpen((v) => !v)}
       >
         <span><strong>{shown}</strong></span>
-        <i aria-hidden="true">⌄</i>
+        <span className="select-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 9 7 7 7-7" /></svg></span>
       </button>
       {open ? (
         <div className="calendar-panel" id={listId} role="dialog" aria-label={label}>

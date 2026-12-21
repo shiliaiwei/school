@@ -1,10 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { navLinks, quickLinks, routes, site } from "@/data/site";
+import { navLinks, quickLinks, routes } from "@/data/site";
 import { QuickIcon } from "./Icons";
 
 export function Header() {
@@ -76,11 +75,10 @@ export function Header() {
         </div>
 
         <Link className="brand" href="/" prefetch scroll aria-label="SNP International School home" onPointerEnter={warm("/")} onTouchStart={warm("/")}>
-          <Image quality={92} src={site.logo} alt="SNP logo" width={54} height={54} priority />
           <span className="brand-text">
             <strong>SNP</strong>
             <span>International School</span>
-            <small>Cambodia · Since 2013</small>
+            <small><span>Cambodia · </span><b className="brand-since">Since 2013</b></small>
           </span>
         </Link>
 
