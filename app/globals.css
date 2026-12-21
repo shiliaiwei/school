@@ -605,3 +605,11 @@ section[id], div[id] { scroll-margin-top: 118px; }
   .nav-item.open .nav-dropdown { animation: dropdownSlideDownPhone 0.22s cubic-bezier(0.22, 1, 0.36, 1) both; }
 }
 @media (prefers-reduced-motion: reduce) { .nav-item.open .nav-dropdown { animation: none; } }
+
+/* No line between header top and main navigation; brand title never cut */
+.site-header { box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
+.main-nav { border-top: 0; }
+.header-top { max-height: 96px; overflow: visible; }
+.site-header.header-hidden .header-top { overflow: hidden; }
+.brand, .brand-text { overflow: visible; }
+.brand-text strong, .brand-text span, .brand-text small { line-height: 1.25; }
