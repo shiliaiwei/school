@@ -1,3 +1,5 @@
+import { artSetImage, beltImage, dictionaryImage, footballImage, scienceKitImage, tieImage, toteBagImage, umbrellaImage } from "./shopImages";
+
 export type Product = {
   id: string;
   category: string;
@@ -27,4 +29,12 @@ export const products: Product[] = [
   { id: "hat", category: "Uniform", name: "School Hat", description: "Green school cap for sun, sport and outdoor time.", material: "Breathable cotton blend, adjustable strap.", made: "Designed in SNP green, neat school style.", image: "/images/shop/product-hat.webp" },
   { id: "socks", category: "Uniform", name: "School Socks", description: "White school socks, soft and clean every day.", material: "Soft cotton blend, stretch comfortable fit.", made: "Designed for uniform, sport and daily wear.", image: "/images/shop/product-socks.webp" },
   { id: "pencil-case", category: "Write", name: "Pencil Case", description: "Green pencil case with pencils and pens inside.", material: "Strong canvas, smooth zip, big space.", made: "Designed neat in school bag, easy open.", image: "/images/shop/product-pencil-case.webp" },
+  { id: "tie", category: "Uniform", name: "School Tie", description: "Green striped school tie, smart with SNP uniform.", material: "Smooth woven fabric, neat stripe design.", made: "Designed in SNP green for formal school days.", image: tieImage },
+  { id: "belt", category: "Uniform", name: "School Belt", description: "Black school belt with strong silver buckle.", material: "Strong leather-look strap, metal buckle.", made: "Designed neat and durable for daily uniform.", image: beltImage },
+  { id: "tote-bag", category: "Carry", name: "School Tote Bag", description: "Green canvas tote for books and school things.", material: "Thick canvas, strong handles.", made: "Designed simple, light and easy to carry.", image: toteBagImage },
+  { id: "art-set", category: "Write", name: "Art Colour Set", description: "Colour pencils in a strong case for art class.", material: "Bright colour pencils, hard zip case.", made: "Designed for drawing, colour and creativity.", image: artSetImage },
+  { id: "dictionary", category: "Learn", name: "English Dictionary", description: "Dictionary book for English words and reading.", material: "Thick paper, strong green hard cover.", made: "Designed for vocabulary, homework and study.", image: dictionaryImage },
+  { id: "science-kit", category: "Learn", name: "Science Kit", description: "Microscope and science tools for discovery.", material: "Safe school science tools and test tubes.", made: "Designed for experiments and curious minds.", image: scienceKitImage },
+  { id: "umbrella", category: "Daily", name: "School Umbrella", description: "Green umbrella for rain and sun protection.", material: "Strong waterproof fabric, curved handle.", made: "Designed easy to hold for school travel.", image: umbrellaImage },
+  { id: "football", category: "Sport", name: "Football", description: "Football for sport, team games and playground.", material: "Strong stitched panels, soft touch surface.", made: "Designed for training, matches and fun.", image: footballImage },
 ];

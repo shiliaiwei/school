@@ -113,3 +113,10 @@ export const k12Pathways: Card[] = [
   { kicker: "Grades 1 to 6", title: "Primary School", text: "Strong English and Khmer, reading, writing, mathematics, character and confidence.", image: primaryImage, alt: "SNP primary students reading together" },
   { kicker: "Grades 7 to 12", title: "Secondary School", text: "Knowledge, English, computer skills, teamwork and preparation for the future.", image: secondaryImage, alt: "SNP secondary students in computer and science learning" },
 ];
+
+export const libraryActivities = [
+  { id: "read", label: "Read", title: "Read every day", text: "Story time, quiet reading and books children love.", points: ["Story Books", "English Books", "Khmer Books", "Reading Corner"] },
+  { id: "learn", label: "Learn", title: "Learn new words", text: "Language, vocabulary and knowledge step by step.", points: ["English Levels", "Khmer Language", "Dictionary Skills", "Homework Help"] },
+  { id: "study", label: "Study", title: "Study with focus", text: "A calm place for homework, revision and projects.", points: ["Study Corner", "Research Corner", "Class Projects", "Exam Practice"] },
+  { id: "discover", label: "Discover", title: "Discover the world", text: "Science, nature, art and imagination open new worlds.", points: ["Science and World", "Art and Music", "Animals and Nature", "Draw and Write"] },
+] as const;

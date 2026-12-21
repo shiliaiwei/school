@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CardGrid, CtaBand, PageHero, Section, SectionHeading } from "@/components/Sections";
 import { libraryCards, libraryQuiet } from "@/data/content";
+import { LibraryExplorer } from "@/components/LibraryExplorer";
 
-export const metadata: Metadata = { title: "Library" };
+export const metadata: Metadata = { title: "Library | Read, Learn, Study, Discover", description: "SNP International School library in Siem Reap: quiet reading, English and Khmer books, study corner, research and discovery activities.", alternates: { canonical: "/library" } };
 
 export default function LibraryPage() {
   return (
@@ -16,6 +17,10 @@ export default function LibraryPage() {
         alt="SNP school library"
       />
       <Section>
+        <SectionHeading kicker="Explore Activities" title="Read. Learn. Study. Discover." text="Tap an activity to explore library life at SNP." />
+        <LibraryExplorer />
+      </Section>
+      <Section tone="ice">
         <SectionHeading title="Books for reading, study, homework and discovery." />
         <CardGrid cards={libraryCards} />
         <div className="library-note">

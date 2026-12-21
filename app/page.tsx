@@ -13,12 +13,6 @@ const uniformItems = [
   ["Shoes", "Neat black school shoes"],
 ] as const;
 
-const qualityPoints = [
-  ["Strong Learning", "English and Khmer, step by step."],
-  ["Caring Teachers", "Every child known. Every child guided."],
-  ["Safe Campus", "A calm place to learn and grow."],
-] as const;
-
 const whyChoose = [
   ["Confidence", "Children speak, read and lead with confidence."],
   ["Character", "Respect, kindness and good habits every day."],
@@ -39,18 +33,9 @@ export default function HomePage() {
       <HeroCarousel />
 
       <section className="quality" aria-label="Quality education">
-        <div className="quality-inner">
+        <div className="quality-inner quality-one-line">
           <small className="kicker">Our Principal Goal</small>
-          <h2>Quality education for every child.</h2>
-          <p className="quality-lead">Simple. Strong. Trusted since 2013.</p>
-          <div className="quality-grid">
-            {qualityPoints.map(([title, text]) => (
-              <article key={title}>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </article>
-            ))}
-          </div>
+          <h2>Provide quality education, develop strong English and digital skills, build discipline and confidence.</h2>
         </div>
       </section>
 
@@ -84,7 +69,6 @@ export default function HomePage() {
                 <div key={title}>{title}<span>{text}</span></div>
               ))}
             </div>
-            <Link className="button button-green" href="/shop#uniform3d">View Uniform in Shop</Link>
           </div>
           <figure>
             <Image quality={92} src="/images/home/home-uniform.webp" alt="SNP boy and girl in school uniform with backpacks and books" width={1400} height={1050} sizes="(max-width: 900px) 100vw, 55vw" priority />

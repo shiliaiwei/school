@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { ShopExplorer } from "@/components/ShopExplorer";
 import { CtaBand, PageHero, Section, SectionHeading } from "@/components/Sections";
-import { Uniform3D } from "@/components/Uniform3D";
 
-export const metadata: Metadata = { title: "Shop" };
+export const metadata: Metadata = { title: "School Shop | Uniform and Learning Equipment", description: "SNP school shop: uniform, tie, belt, backpack, books, art, science, sport and daily school equipment. Ask the school office.", alternates: { canonical: "/shop" } };
 
 export default function ShopPage() {
   return (
@@ -18,7 +17,6 @@ export default function ShopPage() {
       <Section>
         <SectionHeading kicker="School Shop" title="Choose by category." text="Tap a product to view material, made and design detail." />
         <ShopExplorer />
-        <Uniform3D />
       </Section>
       <CtaBand />
     </>
