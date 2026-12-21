@@ -1,10 +1,41 @@
 import type { MetadataRoute } from "next";
 import { routes, site } from "@/data/site";
 
+const priorities: Record<string, number> = {
+  "/": 1,
+  "/admissions": 0.95,
+  "/academics": 0.95,
+  "/book-tour": 0.9,
+  "/about": 0.85,
+  "/contact": 0.85,
+  "/campus-view": 0.8,
+  "/student-life": 0.75,
+  "/library": 0.7,
+  "/shop": 0.7,
+  "/news": 0.65,
+};
+
+const images: Record<string, string> = {
+  "/": "/images/home/cover-walk-school.webp",
+  "/about": "/images/about/about-classroom.webp",
+  "/academics": "/images/academics/academics-children.webp",
+  "/admissions": "/images/campus/campus-welcome.webp",
+  "/student-life": "/images/student-life/student-life-sport.webp",
+  "/news": "/images/news/news-academic-year.webp",
+  "/contact": "/images/campus/campus-welcome.webp",
+  "/book-tour": "/images/book-tour/book-tour-welcome.webp",
+  "/campus-view": "/images/campus/campus-main.webp",
+  "/shop": "/images/shop/shop-hero.webp",
+  "/library": "/images/library/library-hero.webp",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date("2026-12-21T00:00:00+07:00");
   return routes.map((route) => ({
     url: `${site.url}${route === "/" ? "" : route}`,
-    changeFrequency: route === "/" ? "weekly" : "monthly",
-    priority: route === "/" ? 1 : 0.8,
+    lastModified,
+    changeFrequency: route === "/" || route === "/news" ? "weekly" : "monthly",
+    priority: priorities[route] ?? 0.7,
+    images: [`${site.url}${images[route]}`],
   }));
 }

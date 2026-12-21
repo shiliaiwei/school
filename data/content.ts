@@ -1,3 +1,4 @@
+
 export type Card = { kicker: string; title: string; text: string; image?: string; alt?: string; points?: string[] };
 
 export const programs: Card[] = [
@@ -25,15 +26,29 @@ export const englishLevels: Card[] = [
 ];
 
 export const values: Card[] = [
-  { kicker: "Mission", title: "Quality Education", text: "Strong English and digital skills, discipline and confidence, for the genuine needs of our community." },
-  { kicker: "Vision", title: "Ready for the Future", text: "Knowledge, skills and opportunity for further study, professional careers and societal leadership." },
+  { kicker: "Mission", title: "Quality Education", text: "Provide quality education, develop strong English and digital skills, build discipline and confidence, support deserving students, and deliver learning programs that address the genuine needs of our community." },
+  { kicker: "Vision", title: "Ready for the Future", text: "To become a high-quality educational institution that provides knowledge, skills, and opportunities to students, preparing them with confidence for further academic studies, professional careers, and future societal leadership." },
   { kicker: "Values", title: "Character First", text: "", points: ["Discipline and accountability", "Integrity and kindness", "Curiosity and innovation"] },
 ];
 
 export const enrollSteps = [
-  { title: "Free Consultation", text: "Visit campus, talk with our team, free level check for the right class." },
-  { title: "Select Schedule", text: "Morning, afternoon, evening or weekend. Choose what fits your family." },
-  { title: "Enroll and Start", text: "Register at the school office, receive textbooks and materials, join class." },
+  { title: "Inquire and Visit", text: "Send the application inquiry, book a tour, see campus and meet our team." },
+  { title: "Free Placement Check", text: "Free level check. Your child joins the right class by ability, not only by age." },
+  { title: "Choose Program", text: "Kindergarten, Primary Grades 1 to 6, Secondary Grades 7 to 12, English or Computer Skills." },
+  { title: "Choose Schedule", text: "Morning, afternoon, evening or weekend. Choose the time that fits your family." },
+  { title: "Application and Confirm", text: "Complete the application with our office. We confirm program, schedule and next step clearly." },
+  { title: "Start Learning", text: "Receive uniform and textbooks for one year enrollment, meet teachers and join class with confidence." },
+];
+
+export const applicationChecklist = [
+  "Parent name and phone number",
+  "Child age and grade or program",
+  "Preferred schedule: morning, afternoon, evening or weekend",
+  "Questions about placement, tuition or scholarships",
+];
+
+export const intakeHighlights = [
+  "Kindergarten", "Grades 1 to 6", "Grades 7 to 12", "English A1 to C1", "Computer Skills", "Free Placement Check",
 ];
 
 export const tourSteps = [
@@ -100,8 +115,34 @@ export const campusGallery = [
   { src: "/images/campus/campus-welcome.webp", alt: "Welcome to SNP", caption: "Welcome to SNP" },
 ];
 
-export const programOptions = [
-  "Children Program (Ages 6 to 12)",
-  "General English (Age 14+)",
-  "Computer Skills (Age 10+)",
+export type ProgramOption = { value: string; label: string; detail: string; group: string };
+
+export const programOptions: ProgramOption[] = [
+  { value: "Kindergarten", label: "Kindergarten", detail: "Play, language and confidence", group: "School Program" },
+  { value: "Primary School (Grades 1 to 6)", label: "Primary School", detail: "Grades 1 to 6 · English and Khmer", group: "School Program" },
+  { value: "Secondary School (Grades 7 to 12)", label: "Secondary School", detail: "Grades 7 to 12 · Future ready", group: "School Program" },
+  { value: "Children Program (Ages 6 to 12)", label: "Children English", detail: "Ages 6 to 12 · Four skills", group: "English and Skills" },
+  { value: "General English (Age 14+)", label: "General English", detail: "Age 14+ · Beginner A1 to Advanced C1", group: "English and Skills" },
+  { value: "Computer Skills (Age 10+)", label: "Computer Skills", detail: "Age 10+ · Typing, Office, coding, safety", group: "English and Skills" },
 ];
+
+export const scheduleOptions: ProgramOption[] = [
+  { value: "Morning", label: "Morning", detail: "Start the day learning", group: "Preferred Schedule" },
+  { value: "Afternoon", label: "Afternoon", detail: "After morning school", group: "Preferred Schedule" },
+  { value: "Evening", label: "Evening", detail: "For older students and General English", group: "Preferred Schedule" },
+  { value: "Weekend", label: "Weekend", detail: "Saturday and Sunday learning", group: "Preferred Schedule" },
+  { value: "Not sure yet", label: "Not sure yet", detail: "Our office will help you choose", group: "Preferred Schedule" },
+];
+
+export const k12Pathways: Card[] = [
+  { kicker: "Kindergarten", title: "Kindergarten", text: "Play, English and Khmer language, social confidence and a love of learning.", image: "/images/academics/academics-kindergarten.webp", alt: "SNP kindergarten children learning through play" },
+  { kicker: "Grades 1 to 6", title: "Primary School", text: "Strong English and Khmer, reading, writing, mathematics, character and confidence.", image: "/images/academics/academics-primary.webp", alt: "SNP primary students reading together" },
+  { kicker: "Grades 7 to 12", title: "Secondary School", text: "Knowledge, English, computer skills, teamwork and preparation for the future.", image: "/images/academics/academics-secondary.webp", alt: "SNP secondary students in computer and science learning" },
+];
+
+export const libraryActivities = [
+  { id: "read", label: "Read", title: "Read every day", text: "Story time, quiet reading and books children love.", points: ["Story Books", "English Books", "Khmer Books", "Reading Corner"] },
+  { id: "learn", label: "Learn", title: "Learn new words", text: "Language, vocabulary and knowledge step by step.", points: ["English Levels", "Khmer Language", "Dictionary Skills", "Homework Help"] },
+  { id: "study", label: "Study", title: "Study with focus", text: "A calm place for homework, revision and projects.", points: ["Study Corner", "Research Corner", "Class Projects", "Exam Practice"] },
+  { id: "discover", label: "Discover", title: "Discover the world", text: "Science, nature, art and imagination open new worlds.", points: ["Science and World", "Art and Music", "Animals and Nature", "Draw and Write"] },
+] as const;

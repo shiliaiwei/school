@@ -16,8 +16,8 @@ export function PageHero({ kicker, title, text, image, alt }: { kicker: string; 
   );
 }
 
-export function Section({ tone = "white", children }: { tone?: "white" | "ice" | "plain"; children: ReactNode }) {
-  return <section className={`section section-${tone}`}><div className="container">{children}</div></section>;
+export function Section({ tone = "white", id, children }: { tone?: "white" | "ice" | "plain"; id?: string; children: ReactNode }) {
+  return <section id={id} className={`section section-${tone}`}><div className="container">{children}</div></section>;
 }
 
 export function SectionHeading({ kicker, title, text }: { kicker?: string; title: string; text?: string }) {

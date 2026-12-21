@@ -3,6 +3,8 @@ import Link from "next/link";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { CardGrid, CtaBand, Section, SectionHeading } from "@/components/Sections";
 import { WelcomeCta } from "@/components/WelcomeCta";
+import { Faq } from "@/components/Faq";
+import { pageMetadata } from "@/lib/seo";
 import { programs } from "@/data/content";
 import { site } from "@/data/site";
 
@@ -11,12 +13,6 @@ const uniformItems = [
   ["Backpack", "Ready for every school day"],
   ["Books", "Learning in hand"],
   ["Shoes", "Neat black school shoes"],
-] as const;
-
-const qualityPoints = [
-  ["Strong Learning", "English and Khmer, step by step."],
-  ["Caring Teachers", "Every child known. Every child guided."],
-  ["Safe Campus", "A calm place to learn and grow."],
 ] as const;
 
 const whyChoose = [
@@ -33,24 +29,24 @@ const stats = [
   ["Safe", "Caring community"],
 ] as const;
 
+export const metadata = pageMetadata({
+  title: "SNP International School Siem Reap",
+  description: "SNP International School Siem Reap, Cambodia: kindergarten, Grades 1 to 12, English, Khmer and computer skills. Safe, caring quality education since 2013. Book a tour.",
+  path: "/",
+  keywords: ["kindergarten Siem Reap", "primary school Siem Reap", "secondary school Siem Reap", "English school Siem Reap", "computer skills Cambodia", "Prasat Bakong school"],
+  image: "/images/home/cover-walk-school.webp",
+  imageAlt: "SNP International School Siem Reap students in uniform walking to school",
+});
+
 export default function HomePage() {
   return (
     <>
       <HeroCarousel />
 
       <section className="quality" aria-label="Quality education">
-        <div className="quality-inner">
+        <div className="quality-inner quality-one-line">
           <small className="kicker">Our Principal Goal</small>
-          <h2>Quality education for every child.</h2>
-          <p className="quality-lead">Simple. Strong. Trusted since 2013.</p>
-          <div className="quality-grid">
-            {qualityPoints.map(([title, text]) => (
-              <article key={title}>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </article>
-            ))}
-          </div>
+          <h1>SNP International School Siem Reap</h1><p className="quality-goal">Provide quality education, develop strong English and digital skills, build discipline and confidence.</p>
         </div>
       </section>
 
@@ -84,7 +80,6 @@ export default function HomePage() {
                 <div key={title}>{title}<span>{text}</span></div>
               ))}
             </div>
-            <Link className="button button-green" href="/shop#uniform3d">View Uniform in Shop</Link>
           </div>
           <figure>
             <Image quality={92} src="/images/home/home-uniform.webp" alt="SNP boy and girl in school uniform with backpacks and books" width={1400} height={1050} sizes="(max-width: 900px) 100vw, 55vw" priority />
@@ -156,6 +151,7 @@ export default function HomePage() {
         </div>
       </Section>
 
+      <Faq />
       <CtaBand />
     </>
   );

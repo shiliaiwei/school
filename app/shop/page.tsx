@@ -1,9 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ShopExplorer } from "@/components/ShopExplorer";
 import { CtaBand, PageHero, Section, SectionHeading } from "@/components/Sections";
-import { Uniform3D } from "@/components/Uniform3D";
 
-export const metadata: Metadata = { title: "Shop" };
+export const metadata = pageMetadata({ title: "School Uniform and Equipment Shop in Siem Reap", description: "SNP International School shop in Siem Reap: boys and girls uniform, backpack, books, art, science, sport and daily school equipment. Ask the school office.", path: "/shop", keywords: ["school uniform Siem Reap", "school shop Cambodia"], image: "/images/shop/shop-hero.webp" });
 
 export default function ShopPage() {
   return (
@@ -18,7 +17,6 @@ export default function ShopPage() {
       <Section>
         <SectionHeading kicker="School Shop" title="Choose by category." text="Tap a product to view material, made and design detail." />
         <ShopExplorer />
-        <Uniform3D />
       </Section>
       <CtaBand />
     </>
