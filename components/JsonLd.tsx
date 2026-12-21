@@ -21,6 +21,14 @@ const graph = {
         addressCountry: "KH",
       },
       hasMap: site.directionsUrl,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "SNP Programs",
+        itemListElement: [
+          "Kindergarten", "Primary School Grades 1-6", "Secondary School Grades 7-12",
+          "Children English Program", "General English A1-C1", "Computer Skills",
+        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "EducationalOccupationalProgram", name } })),
+      },
     },
     {
       "@type": "WebSite",

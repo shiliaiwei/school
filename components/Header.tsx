@@ -11,6 +11,7 @@ export function Header() {
   const pathname = usePathname();
   const router = useRouter();
   const [hidden, setHidden] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
   const lastY = useRef(0);
 
   useEffect(() => {
@@ -50,6 +51,7 @@ export function Header() {
 
   // New page starts at the top instantly: no slide, no bottom-to-top scroll.
   useEffect(() => {
+    setOpenMenu(null);
     setHidden(false);
     lastY.current = 0;
     if (!window.location.hash) {
@@ -92,23 +94,65 @@ export function Header() {
         </div>
       </div>
 
-      <nav className="main-nav" aria-label="Main navigation">
+      <nav className="main-nav" aria-label="Main navigation" onMouseLeave={() => setOpenMenu(null)}>
         <div className="main-nav-inner">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              prefetch
-              scroll
-              onPointerEnter={warm(link.href)}
-              onTouchStart={warm(link.href)}
-              onFocus={warm(link.href)}
-              aria-current={pathname === link.href ? "page" : undefined}
-              className={pathname === link.href ? "active" : undefined}
-            >
-              {link.label}
-            </Link>
-          ))}
+          {navLinks.map((link) => {
+            const active = pathname === link.href || link.children?.some((child) => child.href.split("#")[0] === pathname && pathname !== "/");
+            const open = openMenu === link.label;
+            return (
+              <div
+                key={link.label}
+                className={open ? "nav-item open" : "nav-item"}
+                onMouseEnter={() => setOpenMenu(link.children ? link.label : null)}
+              >
+                <span className="nav-title">
+                  <Link
+                    href={link.href}
+                    prefetch
+                    scroll
+                    onPointerEnter={warm(link.href)}
+                    onTouchStart={warm(link.href)}
+                    onFocus={() => { warm(link.href)(); setOpenMenu(link.children ? link.label : null); }}
+                    onClick={() => setOpenMenu(null)}
+                    aria-current={pathname === link.href ? "page" : undefined}
+                    className={active ? "active" : undefined}
+                  >
+                    {link.label}
+                  </Link>
+                  {link.children ? (
+                    <button
+                      type="button"
+                      className="nav-caret"
+                      aria-label={`${link.label} menu`}
+                      aria-expanded={open}
+                      onClick={() => setOpenMenu(open ? null : link.label)}
+                    >
+                      <span aria-hidden="true">▾</span>
+                    </button>
+                  ) : null}
+                </span>
+                {link.children ? (
+                  <div className="nav-dropdown" role="menu" aria-label={`${link.label} submenu`}>
+                    {link.children.map((child) => (
+                      <Link
+                        key={child.label}
+                        href={child.href}
+                        prefetch
+                        scroll={child.href.includes("#") ? false : true}
+                        role="menuitem"
+                        onPointerEnter={warm(child.href.split("#")[0])}
+                        onFocus={warm(child.href.split("#")[0])}
+                        onClick={() => setOpenMenu(null)}
+                      >
+                        <strong>{child.label}</strong>
+                        <small>{child.text}</small>
+                      </Link>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            );
+          })}
         </div>
       </nav>
     </header>

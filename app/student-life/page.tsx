@@ -17,11 +17,11 @@ export default function StudentLifePage() {
       <Section>
         <CardGrid cards={lifeCards} imageCards />
       </Section>
-      <Section tone="ice">
+      <Section tone="ice" id="outdoor">
         <SectionHeading kicker="Playground, Garden and Sport" title="Fresh air, green garden, strong body, happy mind." />
         <CardGrid cards={outdoorCards} imageCards />
       </Section>
-      <Section>
+      <Section id="achievements">
         <SectionHeading kicker="Achievements" title="Proud moments from our students." />
         <Timeline items={achievements} />
       </Section>

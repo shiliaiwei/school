@@ -17,8 +17,11 @@ export const metadata: Metadata = {
   publisher: site.name,
   category: "education",
   keywords: [
-    "SNP International School", "international school Siem Reap",
-    "school Prasat Bakong", "English school Cambodia", "Khmer school",
+    "SNP International School", "SNP International School Siem Reap",
+    "international school Siem Reap", "kindergarten Siem Reap",
+    "primary school Siem Reap", "secondary school Cambodia",
+    "Grades 1 to 12 Cambodia", "school Prasat Bakong",
+    "English school Cambodia", "Khmer school", "computer skills school",
     "children school Siem Reap", "book a school tour",
   ],
   alternates: { canonical: "/" },
@@ -26,7 +29,11 @@ export const metadata: Metadata = {
     index: true, follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
-  icons: { icon: site.logo },
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png", sizes: "512x512" }],
+    shortcut: ["/favicon.png"],
+    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
+  },
   openGraph: {
     type: "website",
     locale: "en_US",

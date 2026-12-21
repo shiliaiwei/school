@@ -7,7 +7,11 @@ import { headOfSchool, principal, schoolOffice, teachers } from "@/data/structur
 import { staffList, teacherList } from "@/data/people";
 import { founderImage } from "@/data/founderImage";
 
-export const metadata: Metadata = { title: "About Us" };
+export const metadata: Metadata = {
+  title: "About Us | Founder, Teachers and School Structure",
+  description: "About SNP International School Siem Reap since 2013: founder message, mission and values, school structure, 24 teachers and all staff.",
+  alternates: { canonical: "/about" },
+};
 
 const structure = [
   ["Head of School", "School direction, quality and safety.", headOfSchool],
@@ -35,11 +39,11 @@ export default function AboutPage() {
           <Facts items={["Established March 2013", "Prasat Bakong, Siem Reap", "English + Khmer"]} />
         </div>
       </Section>
-      <Section tone="ice">
+      <Section tone="ice" id="mission">
         <SectionHeading kicker="Our Mission and Values" title="Quality bilingual education and sustainable community impact." />
         <CardGrid cards={values} />
       </Section>
-      <Section>
+      <Section id="founder">
         <div className="split">
           <div className="split-image">
             <Image unoptimized src={founderImage} alt="SNP Founder and Managing Director" fill sizes="(max-width: 900px) 100vw, 50vw" />
@@ -53,7 +57,7 @@ export default function AboutPage() {
           </div>
         </div>
       </Section>
-      <Section>
+      <Section id="structure">
         <SectionHeading kicker="School Structure" title="Simple, official management." />
         <div className="structure-grid">
           {structure.map(([role, text, image]) => (
@@ -65,7 +69,7 @@ export default function AboutPage() {
           ))}
         </div>
       </Section>
-      <Section tone="ice">
+      <Section tone="ice" id="teachers">
         <SectionHeading kicker="Our Teachers" title="24 teachers. Strong learning, caring guidance." />
         <div className="people-grid">
           {teacherList.map((person) => (
@@ -77,7 +81,7 @@ export default function AboutPage() {
           ))}
         </div>
       </Section>
-      <Section>
+      <Section id="staff">
         <SectionHeading kicker="Our Staff" title="All staff. Safe, clean, supported campus." />
         <div className="people-grid">
           {staffList.map((person) => (

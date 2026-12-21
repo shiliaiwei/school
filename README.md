@@ -19,3 +19,14 @@ npm run build
 
 Forms open the visitor email app addressed to the school office. No database.
 Replace an image by keeping the same file name in `public/images/`.
+
+## Navigation and future realtime API
+
+Main navigation shows main titles only: Home, About, Academics, Admissions,
+Student Life, News, Contact. Detail opens in hover dropdowns on PC and tap
+dropdowns on phone. Academics covers Kindergarten, Primary Grades 1-6,
+Secondary Grades 7-12, English and Computer Skills.
+
+Future backend: set `NEXT_PUBLIC_SNP_API_URL` (see `.env.example`).
+`lib/school-api.ts` defines the contract; local collected content is the
+fallback. Public read-only structure is served at `/api/site`.
